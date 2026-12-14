@@ -101,8 +101,8 @@ self.TRIP = {
       body: "호주 검역은 아주 엄격해요. 과자·라면·육포 같은 음식이 있으면 입국 신고서(Incoming Passenger Card)에 '있음(Yes)'으로 체크하고 검사대에서 보여 주면 돼요. 신고 안 하고 걸리면 벌금이 커요."
     },
     {
-      from: "2027-02-09 07:00",
-      to: "2027-02-09 11:00",
+      from: "2027-02-12 07:00",
+      to: "2027-02-12 11:00",
       title: "피시마켓에서 뭐 먹을까",
       body: "회도 좋고, 그릴 랍스터나 피시앤칩스도 있어요. 10시 반에는 Tam Jiak(말레이시아)에서 이른 점심이에요.",
       place: "fishmarket"
@@ -129,7 +129,7 @@ self.TRIP = {
       note: "도착 · 하버 워밍업",
       items: [
         { time: "10:05", title: "시드니 1터미널 도착 · 입국심사 · 검역 · 짐 찾기", place: "airport" },
-        { time: "11:30", title: "공항 기차 → 그린스퀘어역 → 숙소에 짐 맡기기 (체크인은 15시)", place: "stay", gather: "공항 기차역 (T1 국제선)" },
+        { time: "11:30", title: "공항 기차 → 그린스퀘어역 → 짐 보관 (숙소 사전 보관 가능 여부 확인 필요)", place: "stay", gather: "공항 기차역 (T1 국제선)" },
         { time: "13:00", title: "점심: 서큘러키에서 미트파이 · 피시앤칩스", place: "circularquay" },
         { time: "14:30", title: "하버 걷기: 더 록스 → 오페라하우스 → 보타닉 가든 → 미시즈 매쿼리스 체어", place: ["rocks", "opera", "mrsmacquarie"] },
         { time: "17:30", title: "숙소 체크인 · 샤워", place: "stay" },
@@ -140,43 +140,47 @@ self.TRIP = {
     {
       date: "2027-02-08",
       label: "2일차",
-      note: "동부 해안 · 그늘이 거의 없어요",
+      note: "쿠지에서 본다이까지 · 저녁은 마술피리",
       items: [
         { time: "07:30", title: "숙소 출발 (더위 전에 걷기)", place: "stay", gather: "숙소 앞" },
         { time: "08:30", end: "11:00", title: "해안길 걷기: 쿠지 → 본다이 (약 6km)", place: ["coastalwalk", "watsons"], alt: ["반만 걷기: 본다이 → 브론테 2.5km (40~50분)", "왓슨스 베이: 페리 + 피시앤칩스 + 더 갭 절벽 전망대 (거의 안 걸어요)", "하버 일몰 세일링·카약 (가격·일정 확인 필요)"] },
         { time: "11:15", title: "본다이 아이스버그 오션풀 수영", place: "icebergspool", alt: ["수영 대신 본다이 해변에서 파라솔 펴고 쉬기"] },
         { time: "13:00", title: "점심: Icebergs Dining Room", place: "icebergs" },
         { time: "15:00", title: "본다이 해변에서 쉬기", place: "bondi" },
-        { time: "17:30", title: "숙소 복귀 · 샤워", place: "stay" },
-        { time: "19:30", title: "저녁: Wan's Cantonese (광둥 요리)", place: "wans" }
+        {"time": "16:00", "title": "숙소 복귀 · 샤워", "place": "stay"},
+        {"time": "17:30", "title": "서큘러키에서 이른 저녁", "place": "circularquay"},
+        {"time": "18:45", "title": "오페라하우스 도착 · 입장 준비", "place": "opera"},
+        {"time": "19:30", "title": "모차르트 〈마술피리〉 · 조앤 서덜랜드 극장", "place": "opera", "end": "22:20"},
+        {"time": "22:20", "title": "공연 종료 후 숙소로", "place": "stay"}
       ]
     },
     {
       date: "2027-02-09",
       label: "3일차",
-      note: "해산물 · 아페리티보",
+      note: "블루마운틴 · 기차 시각은 이동 목표예요",
       items: [
-        { time: "08:00", title: "시드니 피시마켓: 아침으로 흰살 회 (라이트레일 L1)", place: "fishmarket" },
-        { time: "10:30", title: "이른 점심: Tam Jiak (말레이시아 해산물)", place: "tamjiak" },
-        { time: "11:00", title: "물가 산책: 피어몬트 → 바랑가루", place: "barangaroo" },
-        { time: "13:00", title: "숙소에서 쉬기 (한낮 피하기)", place: "stay" },
-        { time: "15:00", title: "NSW 주립미술관 (신관 시드니 모던, 상설 무료)", place: "artgallery" },
-        { time: "17:30", title: "아페리티보: Bar Hernandez (베르무트)", place: "hernandez" },
-        { time: "19:30", title: "저녁: Dear Sainte Éloise (크루도 + 스테이크)", place: "sainteeloise" }
+        {"time": "09:00", "title": "센트럴역에서 카툼바행 기차", "place": ""},
+        {"time": "11:00", "title": "카툼바 도착 · 에코포인트로 이동", "place": ""},
+        {"time": "11:30", "title": "세 자매봉 전망대", "place": "echopoint"},
+        {"time": "12:30", "title": "카툼바에서 점심", "place": ""},
+        {"time": "13:30", "title": "클리프 워크 · 전망대 따라 걷기", "place": "echopoint", "end": "15:30"},
+        {"time": "15:30", "title": "루라 마을에서 커피 한 잔", "place": ""},
+        {"time": "17:00", "title": "기차로 시드니 복귀", "place": ""},
+        {"time": "19:30", "title": "광둥 요리 또는 킹스포드 인도네시아 음식", "place": ["wans", "ayamgoreng", "sedaprasa"]}
       ]
     },
     {
       date: "2027-02-10",
       label: "4일차",
-      note: "동물원 + 블루마운틴 · 하루 종일 기차",
+      note: "헌터밸리 · 2안 Boutique Tours 기준 예시",
       items: [
-        { time: "07:30", title: "센트럴역 → 블랙타운 기차 → 버스", place: "", gather: "숙소 앞", alt: ["페더데일 + 블루마운틴 묶음 당일 투어 (운전·환승 걱정 없음)", "렌터카 (자유롭지만 좌측통행, 편도 2시간 혼자 운전)"] },
-        { time: "08:30", end: "10:30", title: "페더데일 야생동물공원: 캥거루 먹이주기 · 쿼카", place: ["featherdale", "taronga"], alt: ["타롱가 동물원 (서큘러키에서 페리). 캥거루 먹이주기는 없어요"] },
-        { time: "11:00", title: "블랙타운 → 카툼바 기차", place: "" },
-        { time: "12:30", title: "점심: 카툼바", place: "" },
-        { time: "13:30", end: "16:00", title: "에코포인트 (세 자매봉) + 클리프 워크", place: "echopoint", alt: ["블루마운틴 빼고 쉬는 날 · 쇼핑 · 브런치"] },
-        { time: "16:30", title: "루라 마을 → 기차로 복귀", place: "" },
-        { time: "19:00", title: "저녁: 숙소 근처 킹스포드 인도네시아 (Ayam Goreng 99)", place: ["ayamgoreng", "sedaprasa"] }
+        {"time": "06:15", "title": "숙소 출발 · 센트럴역으로", "place": ""},
+        {"time": "07:00", "title": "머큐어 시드니 센트럴 픽업 예정 · 818 George St (Little Regent St 쪽)", "place": ""},
+        {"time": "10:30", "title": "부티크 와이너리 시음 · 세미용과 쉬라즈 비교", "place": ""},
+        {"time": "12:00", "title": "카페 점심과 와인 한 잔 · 투어 포함", "place": ""},
+        {"time": "13:30", "title": "다른 와이너리와 치즈 시음 · 하루 총 3곳 이상", "place": ""},
+        {"time": "18:00", "title": "18:30까지 시내 복귀 예상 · 숙소 가는 길에 장보기", "place": ""},
+        {"time": "20:00", "title": "숙소에서 스테이크와 와인", "place": "stay"}
       ]
     },
     {
@@ -195,13 +199,15 @@ self.TRIP = {
     {
       date: "2027-02-12",
       label: "6일차",
-      note: "자유일 · 마지막 밤",
+      note: "피시마켓 · 미술관과 쇼핑 · 마지막 밤",
       items: [
-        { time: "10:00", title: "늦은 브런치 (시드니 카페)", place: "" },
-        { time: "12:00", title: "패딩턴 옥스퍼드 스트리트 쇼핑", place: "paddington" },
+        {"time": "08:30", "title": "피시마켓 · 흰살 회 또는 익힌 새우와 피시앤칩스", "place": "fishmarket"},
+        {"time": "10:30", "title": "이른 점심 · Tam Jiak", "place": "tamjiak"},
+        {"time": "11:30", "title": "피어몬트에서 바랑가루까지 물가 산책", "place": "barangaroo"},
+        {"time": "13:00", "title": "NSW 주립미술관 또는 패딩턴 쇼핑", "place": ["artgallery", "paddington"]},
         { time: "15:00", title: "숙소에서 쉬기 · 짐 1차 정리", place: "stay" },
         { time: "18:00", title: "하버 일몰 아페리티보 · 로제 한 잔", place: "operabar" },
-        { time: "20:00", title: "저녁: Ho Jiak Haymarket (말레이시아)", place: "hojiak" },
+        { time: "20:00", title: "저녁 · Ho Jiak 또는 Dear Sainte Éloise", place: ["hojiak","sainteeloise"] },
         { time: "22:00", title: "바: Ramblin' Rascal Tavern (코냑·브랜디)", place: ["ramblin", "baxter", "mamak"] }
       ]
     },
@@ -264,7 +270,7 @@ self.TRIP = {
       name: "시드니 오페라하우스",
       en: "Sydney Opera House",
       type: "명소",
-      desc: "들어가지 않고 바깥을 한 바퀴 걸어요. 지붕 타일을 가까이서 보면 흰색과 미색 두 가지가 섞여 있어요.",
+      desc: "첫날은 외관을 보고 월요일 저녁에는 공연을 볼 예정이에요. 지붕 타일을 가까이서 보면 흰색과 미색 두 가지가 섞여 있어요.",
       image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Sydney_Opera_House_-_Dec_2008.jpg/960px-Sydney_Opera_House_-_Dec_2008.jpg",
       credit: "사진: Diliff, CC BY-SA 3.0 / 위키미디어 커먼즈"
     },
@@ -682,5 +688,36 @@ self.TRIP = {
     { title: "오션풀", body: "시드니 해안에는 바닷가 바위를 깎아 만든 바닷물 수영장이 수십 개 있어요. 파도가 수영장 안으로 넘쳐 들어오는 게 특징이에요. 본다이 아이스버그가 가장 유명해요." },
     { title: "오페라하우스 지붕", body: "덴마크 건축가 예른 웃손이 설계했어요. 지붕은 100만 장 넘는 타일로 덮여 있는데, 광택 있는 흰색과 무광 미색 두 가지가 섞여 있어요." },
     { title: "세 자매봉 전설", body: "블루마운틴의 세 바위는 원주민 전설 속 세 자매가 돌로 변한 모습이라고 해요. 산이 파랗게 보이는 건 유칼립투스 나무가 뿜는 기름 성분 때문이에요." }
+  ]
+};
+
+// 날짜별 논의안. 긴 설명은 마지막 배열 요소에서 펼칩니다.
+self.TRIP.ideas = {
+  "2027-02-07": [
+    ["첫날 저녁은 컨디션에 맞춰", "셰리와 타파스를 곁들이는 Tapavino가 기본이에요. 든든한 한 끼가 더 당기면 Balcon by Tapavino로 바꾸고, 피곤하면 칵테일 바는 건너뛰어요."]
+  ],
+  "2027-02-08": [
+    ["마술피리 · 19:30–22:20", "파미나를 구하러 떠난 왕자 타미노와 새잡이 파파게노. 모험을 이어갈수록 누가 악당인지 헷갈리기 시작해요. 독일어 노래에 영어 대사, 영문·중문 간체 자막이 나와요. 휴식 1회 포함 170분이에요.", "좌석 가격과 하이라이트", "1인 F A$55 · E A$79 · D A$149 · C A$229 · B A$299 · A A$339 · 프리미엄 A$399 · 하우스 A$459. 공식 극장 예매 수수료는 주문당 A$8.95예요. E석 3장이라면 총 A$245.95예요. 자막 시야와 세 자리 연석은 예매 전에 확인해요.\n밤의 여왕이 딸에게 복수를 명령하는 초고음 아리아와 두 사람이 한 음절씩 주고받는 파파파 이중창을 먼저 들어보세요.", [["공식 무대 사진·가격","https://www.sydneyoperahouse.com/opera-australia/2027-season/magic-flute"],["밤의 여왕 영상 검색","https://www.youtube.com/results?search_query=Queen+of+the+Night+Diana+Damrau"],["파파파 이중창 검색","https://www.youtube.com/results?search_query=Papageno+Papagena+Duet"]]],
+    ["공연을 쉬면", "본다이에서 더 놀다가 19:30에 Wan’s Cantonese로 가요. 화요일 저녁은 킹스포드로 바꿔요. 수요일 19:30에도 공연이 있지만 투어가 늦어질 수 있어 헌터밸리를 쉬는 경우에만 추천해요."],
+    ["오전엔 서핑도 가능해요", "해안길과 오션풀 대신 본다이 초보 강습 2시간을 잡으면 13시 점심을 살릴 수 있어요. 참고가 A$140, 강습 시각과 가격은 재확인이 필요해요.", "강습 알아보기", "", [["본다이 강습","https://letsgosurfing.com.au/lesson/bondi-surf-experience/"]]]
+  ],
+  "2027-02-09": [
+    ["캥거루와 코알라도 보고 싶다면", "08시쯤 출발해 페더데일을 09:15–10:45에 둘러보고 오후에 세 자매봉으로 가요. 루라 카페와 산책을 줄이면 돼요. 환승이 부담되면 동물원과 산을 묶은 투어도 후보예요."],
+    ["쿼카가 1순위라면", "체험은 10:30 또는 11:00, 한 번에 최대 2명이고 A$250부터예요. 입장료는 별도예요. 셋 다 참여하려면 두 회차의 자리와 총액을 확인해요.", "산까지 갈지, 금요일로 옮길지", "오늘 체험하면 오후에는 에코포인트 위주로 짧게 돌아요. 산책까지 여유 있게 하려면 금요일 오전에 동물원만 따로 가요.", [["체험 사진·요금","https://www.featherdale.com.au/encounters/quokka-selfie/"]]]
+  ],
+  "2027-02-10": [
+    ["헌터밸리 투어 4가지", "화이트는 세미용, 레드는 쉬라즈를 비교해 봐요. 모두 시드니 출발이고 수요일 출발 확정 여부와 3인 잔여석은 확인 전이에요. 가격은 공개 요금 기준이에요."],
+    ["01  전용 차량 · Todd Tours", "08:00–18:30 · 3인 A$1,299부터, 1인 A$433부터. 점심과 시음료는 별도예요.", "맞춤 코스와 주정강화 와인", "숙소에서 출발해 티렐스 → 브로큰우드 → 포도밭 점심 → 드레이턴스 → 오드리 윌킨슨 순으로 요청하는 안이에요. 드레이턴스에서는 셰리 스타일의 아페라와 포트 스타일의 토니를 비교해 봐요. 방문지와 시음 종류는 업체 확인이 필요해요.", [["전용 투어","https://toddtours.au/tours/hunter-valley-wine-tour-day-trip-from-sydney"],["Drayton’s","https://draytonswines.com.au/"]]],
+    ["02  영어 소그룹 · Boutique Tours", "기본안 · 07:00–18:30 · 1인 A$249부터, 셋이 A$747부터. 와이너리 3곳 이상, 치즈와 점심, 와인 한 잔까지 포함해요.", "집결지와 방문 방식", "센트럴역 근처 머큐어 호텔 앞 07시 픽업이 편해요. 소규모 생산자를 중심으로 돌아서 방문지는 매번 달라져요.", [["투어 사진·가격","https://boutiquetoursaustralia.com.au/day-tours-sydney/hunter-valley-wine/"]]],
+    ["03  한국어 소그룹 · 고호주", "07:20 출발 · 약 10시간. 와이너리 3곳 시음 포함, 점심 별도. 성인 요금과 최소 출발 인원은 확인이 필요해요.", "방문지와 차량", "5~14인승 차량으로 헝거포드 힐, 오드리 윌킨슨과 현지 추천 한 곳을 돌아요. 야생 캥거루를 만날 수도 있어요. 월·수·토 운영이에요.", [["마이리얼트립","https://experiences.myrealtrip.com/products/3898406"]]],
+    ["04  한국어 단체 · 하이호주", "08:00–17:00. 1인 A$170, 셋이 A$510. 두 곳 시음 포함, 점심은 따로 잡아요.", "모객 조건과 다른 단체 상품", "07:50 리지스 월드스퀘어 앞 집결 예정. 오드리 윌킨슨과 맥기건, 초콜릿 숍을 돌아요. 월·수·금·일 운영, 최소 4명이라 한 명 이상 더 모여야 해요. 차량 크기는 미정이에요. 규모가 큰 편인 Mate Tours는 최대 23명, 07–19시, 3곳 시음과 피크닉을 포함해 A$189, 점심 포함 A$221이에요.", [["하이호주","https://hihojoo.com/t-tours/item_view.php?product_idx=1424"],["Mate Tours","https://matetours.com.au/day-trips/hunter-valley/"]]],
+    ["와이너리를 건너뛰면", "화요일엔 산에서 천천히 걷고 오늘 오전을 페더데일에 써요. 오후에는 숙소에서 쉬었다가 월요일에 못 본 마술피리를 19:30에 보거나 포츠포인트에서 저녁을 먹어요."]
+  ],
+  "2027-02-11": [
+    ["스노클링 대신 서핑이나 해변 휴식", "맨리 입문 강습은 90분, 참고가 A$85부터예요. 강습 시간과 가격은 다시 확인해요. 둘 다 하려면 오후 노스헤드 산책을 빼고, 쉬고 싶으면 셸리비치에서 점심까지 느긋하게 보내요."]
+  ],
+  "2027-02-12": [
+    ["금요일 오전을 쿼카에게", "화요일에 산만 다녀왔다면 오늘 10:30·11:00 체험을 노려봐요. 두 회차가 필요하면 미리 확보해요. 피시마켓은 늦은 점심으로 옮기고 미술관과 쇼핑은 쉬어요. 15시 짐 정리와 마지막 하버 저녁은 남겨둬요."],
+    ["저녁엔 포츠포인트로", "하버와 차이나타운 대신 17:30 Bar Hernandez에서 베르무트 한 잔, 19:30 Dear Sainte Éloise에서 스테이크와 와인을 즐겨요. 날생선을 피하면 익힌 메뉴를 골라요."]
   ]
 };

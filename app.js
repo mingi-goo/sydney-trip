@@ -325,6 +325,7 @@
             '<span class="kv-sub">' + txt(T.returnFlight.meet) + "</span></dd>"
           : "") +
         "</dl></section>" +
+        '<section class="card"><p class="eyebrow accent">여행 일정 논의 중</p><p class="plan-copy">월요일엔 마술피리, 화요일엔 블루마운틴, 수요일엔 헌터밸리로 가요. 쿼카를 만나는 두 가지 방법도 날짜별로 적어뒀어요.</p><button class="btn primary" type="button" data-tab="schedule">일정과 대안 보기</button></section>' +
         mapCard() + areasCard() +
         weatherCard(t, "before") +
         '<section class="card"><p class="eyebrow">준비물</p><ul class="plain-list">' +
@@ -379,11 +380,35 @@
   }
 
   // ───────── 일정 탭 ─────────
+  var expandedIdeas = new Set();
+  $("#tab-schedule").addEventListener("toggle", function (ev) {
+    var key = ev.target.dataset.idea;
+    if (key) expandedIdeas[ev.target.open ? "add" : "delete"](key);
+  }, true);
+
+  function dayIdeas(day) {
+    var rows = (T.ideas || {})[day.date];
+    if (!rows) return "";
+    return '<aside class="ideas"><h3>함께 볼 정보와 대안</h3>' + rows.map(function (row, i) {
+      var key = day.date + "-" + i;
+      var body = "<h4>" + esc(row[0]) + "</h4><p>" + esc(row[1]) + "</p>";
+      if (row[2]) {
+        body += '<details data-idea="' + key + '"' + (expandedIdeas.has(key) ? ' open' : '') +
+          '><summary>' + esc(row[2]) + '</summary>' +
+          (row[3] ? '<p>' + esc(row[3]) + '</p>' : '') +
+          row[4].map(function (link) {
+            return '<a href="' + esc(link[1]) + '" target="_blank" rel="noopener noreferrer">' + esc(link[0]) + ' ↗</a>';
+          }).join("") + '</details>';
+      }
+      return '<div>' + body + '</div>';
+    }).join("") + "</aside>";
+  }
+
   function renderSchedule() {
     var t = now();
     var s = status(t);
     var curEntry = s.mode === "during" ? s.current : null;
-    var html = '<h1 class="page-title">일정</h1>';
+    var html = '<h1 class="page-title">일정</h1><p class="day-note">논의 중 · 기본 일정 아래에 다른 코스와 비용을 모았어요. 공연과 투어는 예약 전이에요.</p>';
     T.days.forEach(function (day, di) {
       html +=
         '<section class="day" id="day-' + di + '">' +
@@ -415,7 +440,7 @@
           ? '<li><button type="button" class="' + cls + '" id="slot-' + i + '" data-goplace="' + esc(ids.join(",")) + '">' + inner + "</button></li>"
           : '<li><div class="' + cls + '" id="slot-' + i + '">' + inner + "</div></li>";
       });
-      html += "</ul></section>";
+      html += "</ul>" + dayIdeas(day) + "</section>";
     });
     $("#tab-schedule").innerHTML = html;
   }
@@ -681,7 +706,7 @@
     var k = T.places.filter(unlocked).length + "";
     if (k !== placesKey) { placesKey = k; renderPlaces(); }
     if (current === "now") renderNow();
-    if (current === "schedule") renderSchedule();
+    if (current === "schedule" && status(now()).mode !== "before") renderSchedule();
   }
   if (previewMs == null) setInterval(refresh, 30 * 1000);
   document.addEventListener("visibilitychange", function () { if (!document.hidden) refresh(); });
