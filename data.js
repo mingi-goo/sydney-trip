@@ -199,15 +199,16 @@ self.TRIP = {
     {
       date: "2027-02-12",
       label: "6일차",
-      note: "피시마켓 · 미술관과 쇼핑 · 마지막 밤",
+      note: "피시마켓 · 미술관과 쇼핑 · 춘절 차이나타운",
       items: [
         {"time": "08:30", "title": "피시마켓 · 흰살 회 또는 익힌 새우와 피시앤칩스", "place": "fishmarket"},
         {"time": "10:30", "title": "이른 점심 · Tam Jiak", "place": "tamjiak"},
         {"time": "11:30", "title": "피어몬트에서 바랑가루까지 물가 산책", "place": "barangaroo"},
         {"time": "13:00", "title": "NSW 주립미술관 또는 패딩턴 쇼핑", "place": ["artgallery", "paddington"]},
         { time: "15:00", title: "숙소에서 쉬기 · 짐 1차 정리", place: "stay" },
-        { time: "18:00", title: "하버 일몰 아페리티보 · 로제 한 잔", place: "operabar" },
-        { time: "20:00", title: "저녁 · Ho Jiak 또는 Dear Sainte Éloise", place: ["hojiak","sainteeloise"] },
+        { time: "18:00", title: "하버 전망 아페리티보 · 로제 한 잔", place: "operabar" },
+        { time: "19:15", end: "20:00", title: "춘절 차이나타운 산책 · 금요 야시장", place: "chinatownmarket", alt: ["야시장에서 간식과 길거리 음식 구경 · 저녁 식사는 따로"] },
+        { time: "20:00", title: "저녁 · Ho Jiak Haymarket (페낭식 말레이시아 음식)", place: "hojiak" },
         { time: "22:00", title: "바: Ramblin' Rascal Tavern (코냑·브랜디)", place: ["ramblin", "baxter", "mamak"] }
       ]
     },
@@ -565,6 +566,15 @@ self.TRIP = {
       credit: "사진: Chris.sherlock2, CC BY-SA 4.0 / 위키미디어 커먼즈"
     },
     {
+      id: "chinatownmarket",
+      name: "차이나타운 금요 야시장",
+      en: "Chinatown Night Market, Haymarket, Sydney",
+      short: "춘절 분위기 · 금요일 17~22시 · 무료",
+      type: "야시장 · 산책",
+      desc: "시드니 차이나타운에서 매주 금요일 17~22시에 열리는 무료 야시장이에요. 현재 위치는 Hay St와 Harbour St 교차로(Paddy’s Markets 경전철 정류장 옆)이고, 2027년 Dixon St로 복귀할 예정이라 출발 전 공식 홈페이지에서 위치를 다시 확인해요. 춘절 축제 기간에는 차이나타운을 둘러보고 길거리 음식과 간식을 구경해요. 2월 6일의 특별 거리 축제와는 다른 정기 시장이며, 2월 12일 사자춤 등 특별 공연은 아직 확정되지 않았어요.",
+      image: ""
+    },
+    {
       id: "hojiak",
       name: "Ho Jiak Haymarket",
       en: "Ho Jiak Haymarket",
@@ -694,7 +704,8 @@ self.TRIP = {
 // 날짜별 논의안. 긴 설명은 마지막 배열 요소에서 펼칩니다.
 self.TRIP.ideas = {
   "2027-02-07": [
-    ["첫날 저녁은 컨디션에 맞춰", "셰리와 타파스를 곁들이는 Tapavino가 기본이에요. 든든한 한 끼가 더 당기면 Balcon by Tapavino로 바꾸고, 피곤하면 칵테일 바는 건너뛰어요."]
+    ["첫날 저녁은 컨디션에 맞춰", "셰리와 타파스를 곁들이는 Tapavino가 기본이에요. 든든한 한 끼가 더 당기면 Balcon by Tapavino로 바꾸고, 피곤하면 칵테일 바는 건너뛰어요."],
+    ["도착일에 춘절 분위기를 먼저 느끼고 싶다면", "2월 6일 저녁 개막 거리 축제는 비행 일정과 겹쳐요. 2월 7일 차이나타운 쪽 추가 행사가 발표되면 하버 산책 후 저녁을 Haymarket에서 보내는 대안으로 검토해요. 특별 행사 여부는 아직 확인되지 않았고 금요 야시장은 12일 기본 일정에 넣었어요.", "춘절 공식 행사 확인", "시드니 음력설 축제 전체 기간은 2월 6~20일이에요. 시청 앞 사자춤은 2월 10일 13:00·13:30에 예정되어 있지만 헌터밸리 기본 일정과 겹쳐요.", [["시드니시 춘절 행사 안내","https://whatson.cityofsydney.nsw.gov.au/guides/what-to-do-where-to-eat-sydney-lunar-festival"]]]
   ],
   "2027-02-08": [
     ["마술피리 · 19:30–22:20", "파미나를 구하러 떠난 왕자 타미노와 새잡이 파파게노. 모험을 이어갈수록 누가 악당인지 헷갈리기 시작해요. 독일어 노래에 영어 대사, 영문·중문 간체 자막이 나와요. 휴식 1회 포함 170분이에요.", "좌석 가격과 하이라이트", "1인 F A$55 · E A$79 · D A$149 · C A$229 · B A$299 · A A$339 · 프리미엄 A$399 · 하우스 A$459. 공식 극장 예매 수수료는 주문당 A$8.95예요. E석 3장이라면 총 A$245.95예요. 자막 시야와 세 자리 연석은 예매 전에 확인해요.\n밤의 여왕이 딸에게 복수를 명령하는 초고음 아리아와 두 사람이 한 음절씩 주고받는 파파파 이중창을 먼저 들어보세요.", [["공식 무대 사진·가격","https://www.sydneyoperahouse.com/opera-australia/2027-season/magic-flute"],["밤의 여왕 영상 검색","https://www.youtube.com/results?search_query=Queen+of+the+Night+Diana+Damrau"],["파파파 이중창 검색","https://www.youtube.com/results?search_query=Papageno+Papagena+Duet"]]],
@@ -718,6 +729,7 @@ self.TRIP.ideas = {
   ],
   "2027-02-12": [
     ["금요일 오전을 쿼카에게", "화요일에 산만 다녀왔다면 오늘 10:30·11:00 체험을 노려봐요. 두 회차가 필요하면 미리 확보해요. 피시마켓은 늦은 점심으로 옮기고 미술관과 쇼핑은 쉬어요. 15시 짐 정리와 마지막 하버 저녁은 남겨둬요."],
+    ["춘절 차이나타운 · 금요 야시장", "2월 12일 저녁 기본안이에요. 하버에서 한 잔 마신 뒤 차이나타운으로 이동해 19:15부터 야시장과 거리를 둘러보고, 20시에 Ho Jiak Haymarket에서 저녁을 먹어요. 야시장은 금요일 17~22시 운영, 무료예요. 춘절 특별 공연은 아직 확인되지 않았어요.", "위치와 행사 재확인", "현재 야시장은 Hay St와 Harbour St 교차로(Paddy’s Markets 정류장 옆)에서 열리지만 2027년 Dixon St 복귀 예정이라 방문 전에 공식 안내를 확인해요. 거리 축제 본행사는 2월 6일이라 놓치지만, 음력설 축제 기간은 2월 20일까지예요.", [["야시장 운영 및 위치","https://www.chinatownmarkets.com.au/visit"],["시드니시 춘절 행사","https://whatson.cityofsydney.nsw.gov.au/guides/what-to-do-where-to-eat-sydney-lunar-festival"]]],
     ["저녁엔 포츠포인트로", "하버와 차이나타운 대신 17:30 Bar Hernandez에서 베르무트 한 잔, 19:30 Dear Sainte Éloise에서 스테이크와 와인을 즐겨요. 날생선을 피하면 익힌 메뉴를 골라요."]
   ]
 };
