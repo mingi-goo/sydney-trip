@@ -160,14 +160,15 @@ self.TRIP = {
     {
       date: "2027-02-09",
       label: "3일차",
-      note: "블루마운틴 · 루라 마을 · 기차 시각은 이동 목표예요",
+      note: "블루마운틴 · 시닉월드 · 루라 마을 · 기차 시각은 이동 목표예요",
       items: [
         {"time": "09:00", "title": "센트럴역에서 카툼바행 기차", "place": ""},
         {"time": "11:00", "title": "카툼바 도착 · 에코포인트로 이동", "place": ""},
         {"time": "11:30", "title": "세 자매봉 전망대", "place": "echopoint"},
-        {"time": "12:30", "title": "카툼바에서 점심", "place": ""},
-        {"time": "13:30", "title": "클리프 워크 · 전망대 따라 걷기", "place": "echopoint", "end": "15:30"},
-        {"time": "15:30", "title": "루라 마을에서 커피 한 잔", "place": ""},
+        {"time": "12:00", "title": "에코포인트 근처에서 가벼운 점심 후 시닉월드로 이동", "place": "echopoint"},
+        { time: "13:00", end: "15:30", title: "시닉월드 · 산악열차, 스카이웨이, 숲길과 케이블웨이", place: "scenicworld", alt: ["탑승 대신 클리프 워크 · 전망대 따라 걷기"] },
+        { time: "15:30", title: "루라 마을로 이동 · 택시 이용 예정", place: "" },
+        {"time": "16:00", "title": "루라 마을 산책 · 영업 중인 카페에서 커피 한 잔", "place": ""},
         {"time": "17:00", "title": "기차로 시드니 복귀", "place": ""},
         {"time": "19:30", "title": "광둥 요리 또는 킹스포드 인도네시아 음식", "place": ["wans", "ayamgoreng", "sedaprasa"]}
       ]
@@ -478,6 +479,11 @@ self.TRIP = {
         { en: "Steak", ko: "스테이크", desc: "", image: "" },
         { en: "Whole fish", ko: "통생선 구이", desc: "", image: "" }
       ]
+    },
+    {
+      id: "scenicworld",
+      name: "시닉월드", en: "Scenic World Katoomba", type: "자연·체험",
+      desc: "계곡 위를 건너는 스카이웨이와 숲으로 내려가는 산악열차, 열대우림 산책로, 케이블웨이를 즐겨요. 2시간 30분을 잡았어요. 입장 회차와 가격은 예약 전에 확인해요. 대기 줄이 길면 루라 산책을 줄여요.", image: ""
     },
     {
       id: "echopoint",
