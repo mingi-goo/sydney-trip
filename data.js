@@ -199,13 +199,16 @@ self.TRIP = {
     {
       date: "2027-02-12",
       label: "6일차",
-      note: "피시마켓 · 미술관과 쇼핑 · 춘절 차이나타운",
+      note: "피시마켓 · 하버브리지 수영 · 춘절 차이나타운",
       items: [
         {"time": "08:30", "title": "피시마켓 · 흰살 회 또는 익힌 새우와 피시앤칩스", "place": "fishmarket"},
         {"time": "10:30", "title": "이른 점심 · Tam Jiak", "place": "tamjiak"},
         {"time": "11:30", "title": "피어몬트에서 바랑가루까지 물가 산책", "place": "barangaroo"},
         {"time": "13:00", "title": "NSW 주립미술관 또는 패딩턴 쇼핑", "place": ["artgallery", "paddington"]},
-        { time: "15:00", title: "숙소에서 쉬기 · 짐 1차 정리", place: "stay" },
+        { time: "14:45", title: "숙소에서 짐 1차 정리 · 수영복과 수건 챙기기", place: "stay" },
+        { time: "15:20", title: "그린스퀘어역 → 센트럴역 환승 → 밀슨스 포인트역", place: "" },
+        { time: "16:00", end: "17:20", title: "노스 시드니 올림픽 풀 · 하버브리지 아래에서 수영 후 샤워", place: "northpool", alt: ["야외 풀 대관 시 루나파크 앞에서 하버브리지 전망을 보며 산책"] },
+        { time: "17:20", title: "밀슨스 포인트 선착장 → 서큘러키 페리 · 오페라 바까지 도보", place: "circularquay" },
         { time: "18:00", title: "하버 전망 아페리티보 · 로제 한 잔", place: "operabar" },
         { time: "19:15", end: "20:00", title: "춘절 차이나타운 산책 · 금요 야시장", place: "chinatownmarket", alt: ["야시장에서 간식과 길거리 음식 구경 · 저녁 식사는 따로"] },
         { time: "20:00", title: "저녁 · Ho Jiak Haymarket (페낭식 말레이시아 음식)", place: "hojiak" },
@@ -321,6 +324,15 @@ self.TRIP = {
       desc: "바닷가 절벽을 따라 걷는 약 6km 길이에요. 브론테, 클로벨리 오션풀을 지나 본다이에서 끝나요. 그늘이 거의 없어서 물과 선크림 필수예요.",
       image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Bondi_coastal_walk_-_panoramio.jpg/960px-Bondi_coastal_walk_-_panoramio.jpg",
       credit: "사진: Maurice van Creij, CC BY 3.0 / 위키미디어 커먼즈"
+    },
+    {
+      id: "northpool",
+      name: "노스 시드니 올림픽 풀",
+      en: "North Sydney Olympic Pool",
+      type: "수영",
+      desc: "루나파크 옆 하버브리지가 바로 보이는 50m 야외 온수풀이에요. 성인 1회 A$11 기준. 학교 대회로 야외 풀을 대관할 수 있어 방문 전 수영장 홈페이지에서 레인 현황을, 교통 앱에서 돌아갈 페리 시간을 확인해요. 수건과 갈아입을 옷을 챙겨요.",
+      image: "",
+      credit: ""
     },
     {
       id: "icebergspool",
