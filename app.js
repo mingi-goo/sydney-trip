@@ -3,6 +3,54 @@
   "use strict";
 
   var T = self.TRIP;
+
+  // Optional date notes. The access key is never stored by the app.
+  (function () {
+    var count = 0, last = 0, panel;
+    function clear() {
+      count = 0;
+      if (panel) { panel.remove(); panel = null; }
+    }
+    window.addEventListener("pagehide", clear);
+    document.addEventListener("visibilitychange", function () { if (document.hidden) clear(); });
+    document.addEventListener("click", function (e) {
+      if (!e.target.closest("#tab-schedule .page-title")) { count = 0; return; }
+      var t = Date.now();
+      count = t - last < 750 ? count + 1 : 1;
+      last = t;
+      if (count < 5 || panel) return;
+      count = 0;
+      var d = panel = document.createElement("dialog");
+      d.style.cssText = "width:min(88vw,420px);max-height:78dvh;overflow:auto;padding:20px;border:0;border-radius:16px;color:#152835;background:white;line-height:1.65";
+      d.innerHTML = '<button type="button" style="float:right;padding:6px 10px;color:#225">닫기</button><strong>개인 메모</strong><form autocomplete="off" style="margin:20px 0"><input type="password" aria-label="열쇠" placeholder="열쇠 입력" autocomplete="off" style="font-size:16px;width:72%;padding:8px"><button style="padding:9px">열기</button><div role="status"></div></form>';
+      document.body.appendChild(d);
+      d.addEventListener("close",function(){if(panel===d)clear();});
+      d.firstChild.onclick=clear;
+      d.showModal();
+      d.querySelector("form").onsubmit = async function (ev) {
+        ev.preventDefault();
+        var input=d.querySelector("input"), value=input.value.trim();
+        input.value="";
+        try {
+          if (!/^[a-f0-9]{32}$/i.test(value)) throw Error();
+          var bytes = Uint8Array.from(atob("2KsHXmFP+sKOLZWJ8dxtXuo56qDykkkYU4KyFa63jOjLc5uvvHauOslTnY1ZqFgfKCe/d8e25jNJJWveNj8wZpqVCJCVhqop4EhOlIpfqNoG+zblPWdnLQQil9sR95qbLZwDnPV6tAPZoVFMocq0h5hBPaoy0XLxFH2xVGTwVFaAlDTuggOsPprRNu/AGnQ9JXxDPuLbhwoRnI7RWq4Mdd7PirLJcYqP8dzqTZBDQ821uyBjXqZwb6xd+ceQEeQLWjn2xFIj++0XUPfvKio0gHrLSly21VW38kLAcjmW5BL/PBmh5AFW4wWP4YCKALLcblXkmsIkiNjDyU9aC1yfnbo6XRS5IMhksU3KNuVS2U8IHKXtRuIrU4EZdup6GPtQ8g/8w4iSqtmnRL6ZvidQ/mF3GH0VUK146X8ZaF0he4tqMvJzH9Bum6S+wo5QTmAAfKLHzKksHO1EyAlU7XTGIyTLfKkDNDdC9gVxgV+ZMn1TEMsCLV225JrMRPJSDeaoHwK+ojW8yY/bHN47mSOG9yfeb0eq3dKd8+0PmFcXfVVAjQ522JOWBqL2SsXv6oooARME4VwNk+e2Grhqe09j9VDM/161+0pa3NGmvJPD/UQbtAkgcvDCsfdvBI+nwuXgX4WH23npybKgHxz8oGnWDr99UNsKa9My1YcsNhZAXqofI8IzLqmnW3L1d4tk5BRX+1uoXxczAuu7pyIelOe5dvuvadcgGuJ2c+3Mk2+h3XSXDXC8QacTwf6BT7rWIJ+xuX04Z3cORWMZHMseIq8K4D1+iAHbaHX7OlvMawFduAlageGPyUs6mqXCTsX8uNad8X34rRijV5UIlcc/Qan/Q9Rv4LBuvzOuxdPZSJsMekDeMQNXrFEQXAxcvXeGAo7XaL5q073Tkw3qqWaRi9Qpb48lUZLLIlVFx6bWxuwlicjlitBkZbWT+aI8KDGyEc1aVegV+B/ylCoaUg+6oDOcDWKXYRaOyVHyc1uruf/b2TeFT2NBb1pLbxgVcLcd/NCu+IJygYTnKUwUXUKK36Fn+LzJslsJmCSUqEUUeNWUBtLkFqcAuYx4LtRq8roRHgpDMAsNifsRTfiZv/ZLD+Pb0AQrZ3wqYBj2z+PK1s84rL3K9dxau0isdwsEq0KkWWPmCD+T5IkAlQZUt3e4HHkzBzUWj0DuZ0hw0bb/wt2vxlT8F61Y/WHfulV9Qa2lNjkxVWrs6rhYjde4x7Q/GQBV7j9H6ynn9/4hpMxEcVjxc7JPktrkkSHwjf6VlpBYVhFV+1t20rZgWXrop5CjBY6CzJSzNGR55MPWWS5hqQHmu54Zk+vIp2s6trQlF7yWOTuKSyakZ7DfZ/NvnAicEhZY0gsdr7sgQqUbr0YoA4SlqyOW6vsuAMTyEtQRK0HaTZzbEyKYoFyOSsaUjdyh4q9JRz3RhydBOLxaIDR0yE+KaTwDLy2ChaUtDT/b+IK8Fsv9FdtBsCuHwR4fk90="),function(c){return c.charCodeAt(0);});
+          var key = await crypto.subtle.importKey("raw", Uint8Array.from(value.match(/../g),function(x){return parseInt(x,16);}), "AES-GCM", false, ["decrypt"]);
+          var raw = await crypto.subtle.decrypt({name:"AES-GCM",iv:bytes.slice(0,12)},key,bytes.slice(12));
+          if(panel!==d || !d.querySelector("form")) return;
+          var rows=JSON.parse(new TextDecoder().decode(raw));
+          d.querySelector("form").remove();
+          rows.forEach(function(row){
+            var section=document.createElement("details");
+            section.style.cssText="margin-top:16px;padding:12px 0;border-top:1px solid #ddd";
+            section.innerHTML="<summary style='cursor:pointer;font-weight:600'>"+esc(row[0])+"</summary><p style='margin:12px 0'>"+esc(row[1])+"</p>";
+            if(row[3]){var a=document.createElement("a");a.href=row[3];a.textContent=row[2];a.target="_blank";a.rel="noopener noreferrer";section.appendChild(a);}
+            d.appendChild(section);
+          });
+        } catch(err) { if(d.querySelector("[role=status]"))d.querySelector("[role=status]").textContent="열쇠를 확인해 주세요."; }
+      };
+    });
+  })();
+
   var HOUR = 3600 * 1000;
   var TZ_OFFSET = { LOCAL: T.tz.offset, KST: 9 }; // 현지(data.js의 tz.offset), 한국 UTC+9
   var LOCAL_LABEL = T.tz.label + " 시간";
@@ -408,7 +456,7 @@
     var t = now();
     var s = status(t);
     var curEntry = s.mode === "during" ? s.current : null;
-    var html = '<h1 class="page-title">일정</h1><p class="day-note">논의 중 · 기본 일정 아래에 다른 코스와 비용을 모았어요. 공연과 투어는 예약 전이에요.</p>';
+    var html = '<h1 class="page-title" style="cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none">일정</h1><p class="day-note">논의 중 · 기본 일정 아래에 다른 코스와 비용을 모았어요. 공연과 투어는 예약 전이에요.</p>';
     T.days.forEach(function (day, di) {
       html +=
         '<section class="day" id="day-' + di + '">' +
