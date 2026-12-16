@@ -126,13 +126,14 @@ self.TRIP = {
     {
       date: "2027-02-07",
       label: "1일차",
-      note: "도착 · 하버 워밍업",
+      note: "도착 · 하버 산책 · 천문대 피크닉",
       items: [
         { time: "10:05", title: "시드니 1터미널 도착 · 입국심사 · 검역 · 짐 찾기", place: "airport" },
         { time: "11:30", title: "공항 기차 → 그린스퀘어역 → 짐 보관 (숙소 사전 보관 가능 여부 확인 필요)", place: "stay", gather: "공항 기차역 (T1 국제선)" },
         { time: "13:00", title: "점심: 서큘러키에서 미트파이 · 피시앤칩스", place: "circularquay" },
         { time: "14:30", title: "하버 걷기: 더 록스 → 오페라하우스 → 보타닉 가든 → 미시즈 매쿼리스 체어", place: ["rocks", "opera", "mrsmacquarie"] },
-        { time: "17:30", title: "숙소 체크인 · 샤워", place: "stay" },
+        { time: "16:45", title: "숙소 체크인 · 샤워 후 17:30 출발", place: "stay" },
+        { time: "18:10", end: "19:10", title: "천문대 언덕 피크닉 · 돗자리 펴고 하버브리지 바라보기", place: "observatoryhill" },
         { time: "19:30", title: "저녁: Tapavino (셰리 + 스페인 타파스)", place: "tapavino" },
         { time: "21:00", title: "바: Maybe Sammy (워크인)", place: "maybesammy" }
       ]
@@ -140,10 +141,12 @@ self.TRIP = {
     {
       date: "2027-02-08",
       label: "2일차",
-      note: "쿠지에서 본다이까지 · 저녁은 마술피리",
+      note: "왓슨스베이 · 본다이 · 저녁은 마술피리",
       items: [
-        { time: "07:30", title: "숙소 출발 (더위 전에 걷기)", place: "stay", gather: "숙소 앞" },
-        { time: "08:30", end: "11:00", title: "해안길 걷기: 쿠지 → 본다이 (약 6km)", place: ["coastalwalk", "watsons"], alt: ["반만 걷기: 본다이 → 브론테 2.5km (40~50분)", "왓슨스 베이: 페리 + 피시앤칩스 + 더 갭 절벽 전망대 (거의 안 걸어요)", "하버 일몰 세일링·카약 (가격·일정 확인 필요)"] },
+        { time: "07:30", title: "숙소 출발 → 서큘러키 선착장", place: "circularquay", gather: "숙소 앞" },
+        { time: "08:15", title: "왓슨스베이행 페리 · 운항 시각에 맞춰 출발", place: "watsons", alt: ["페리 대신 쿠지 → 본다이 해안길 6km 걷기 (08:30~11:00)"] },
+        { time: "09:00", end: "10:00", title: "왓슨스베이 선착장 → 더 갭 전망대 → 갭 블러프 산책", place: ["thegap", "gapbluff"] },
+        { time: "10:00", title: "380번 버스로 본다이 비치 이동 · 해변 산책", place: "bondi" },
         { time: "11:15", title: "본다이 아이스버그 오션풀 수영", place: "icebergspool", alt: ["수영 대신 본다이 해변에서 파라솔 펴고 쉬기"] },
         { time: "13:00", title: "점심: Icebergs Dining Room", place: "icebergs" },
         { time: "15:00", title: "본다이 해변에서 쉬기", place: "bondi" },
@@ -408,8 +411,17 @@ self.TRIP = {
       ]
     },
     {
+      id: "observatoryhill", name: "천문대 언덕 공원", en: "Observatory Hill Park Sydney", type: "공원", short: "하버브리지 전망 피크닉", desc: "천문대 건물 밖 다리가 보이는 잔디밭에 돗자리를 펴요. 입장이 늦어지면 오후 하버 산책을 줄여요. 저녁 식당까지 걸어갈 시간도 남겨둬요.", image: ""
+    },
+    {
+      id: "thegap", name: "더 갭 전망대", en: "The Gap Lookout Watsons Bay", type: "전망대", desc: "선착장에서 로버트슨 공원을 가로질러 태평양 쪽 절벽 전망대로 가요.", image: ""
+    },
+    {
+      id: "gapbluff", name: "갭 블러프", en: "Gap Bluff Watsons Bay", type: "산책", desc: "더 갭에서 북쪽으로 이어지는 길을 따라 걷고 버스 정류장으로 돌아와요.", image: ""
+    },
+    {
       id: "watsons",
-      name: "왓슨스 베이 (대안)",
+      name: "왓슨스 베이",
       en: "Watsons Bay Sydney",
       short: "페리로 가는 바닷가 마을 + 절벽 전망대",
       type: "바다",
@@ -661,6 +673,7 @@ self.TRIP = {
     "해외결제 카드 (비자·마스터. 아멕스는 수수료가 붙을 수 있어요)",
     "eSIM 또는 로밍",
     "선크림 SPF50, 모자, 선글라스",
+    "3인용 돗자리 (천문대 언덕 피크닉)",
     "수영복, 래시가드 (오션풀·스노클)",
     "편한 운동화 (해안길 6km, 블루마운틴)",
     "어댑터 (호주는 I 타입, 八자 모양 콘센트)",
