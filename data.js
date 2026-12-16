@@ -153,7 +153,7 @@ self.TRIP = {
         {"time": "16:00", "title": "숙소 복귀 · 샤워", "place": "stay"},
         {"time": "17:30", "title": "서큘러키에서 이른 저녁", "place": "circularquay"},
         {"time": "18:45", "title": "오페라하우스 도착 · 입장 준비", "place": "opera"},
-        {"time": "19:30", "title": "모차르트 〈마술피리〉 · 조앤 서덜랜드 극장", "place": "opera", "end": "22:20"},
+        {"time": "19:30", "title": "모차르트 〈마술피리〉 · 조앤 서덜랜드 극장 · E석", "place": "opera", "end": "22:20"},
         {"time": "22:20", "title": "공연 종료 후 숙소로", "place": "stay"}
       ]
     },
@@ -733,7 +733,7 @@ self.TRIP.ideas = {
     ["도착일에 춘절 분위기를 먼저 느끼고 싶다면", "2월 6일 저녁 개막 거리 축제는 비행 일정과 겹쳐요. 2월 7일 차이나타운 쪽 추가 행사가 발표되면 하버 산책 후 저녁을 Haymarket에서 보내는 대안으로 검토해요. 특별 행사 여부는 아직 확인되지 않았고 금요 야시장은 12일 기본 일정에 넣었어요.", "춘절 공식 행사 확인", "시드니 음력설 축제 전체 기간은 2월 6~20일이에요. 시청 앞 사자춤은 2월 10일 13:00·13:30에 예정되어 있지만 헌터밸리 기본 일정과 겹쳐요.", [["시드니시 춘절 행사 안내","https://whatson.cityofsydney.nsw.gov.au/guides/what-to-do-where-to-eat-sydney-lunar-festival"]]]
   ],
   "2027-02-08": [
-    ["마술피리 · 19:30–22:20", "파미나를 구하러 떠난 왕자 타미노와 새잡이 파파게노. 모험을 이어갈수록 누가 악당인지 헷갈리기 시작해요. 독일어 노래에 영어 대사, 영문·중문 간체 자막이 나와요. 휴식 1회 포함 170분이에요.", "좌석 가격과 하이라이트", "1인 F A$55 · E A$79 · D A$149 · C A$229 · B A$299 · A A$339 · 프리미엄 A$399 · 하우스 A$459. 공식 극장 예매 수수료는 주문당 A$8.95예요. E석 3장이라면 총 A$245.95예요. 자막 시야와 세 자리 연석은 예매 전에 확인해요.\n밤의 여왕이 딸에게 복수를 명령하는 초고음 아리아와 두 사람이 한 음절씩 주고받는 파파파 이중창을 먼저 들어보세요.", [["공식 무대 사진·가격","https://www.sydneyoperahouse.com/opera-australia/2027-season/magic-flute"],["밤의 여왕 영상 검색","https://www.youtube.com/results?search_query=Queen+of+the+Night+Diana+Damrau"],["파파파 이중창 검색","https://www.youtube.com/results?search_query=Papageno+Papagena+Duet"]]],
+    ["마술피리 · 19:30–22:20", "파미나를 구하러 떠난 왕자 타미노와 새잡이 파파게노. 모험을 이어갈수록 누가 악당인지 헷갈리기 시작해요. 독일어 노래에 영어 대사, 영문·중문 간체 자막이 나와요. 휴식 1회 포함 170분이에요.", "E석 선택 · 좌석 가격과 하이라이트", "1인 F A$55 · E A$79 · D A$149 · C A$229 · B A$299 · A A$339 · 프리미엄 A$399 · 하우스 A$459. 공식 극장 예매 수수료는 주문당 A$8.95예요. E석 3장이라면 총 A$245.95예요. 자막 시야와 세 자리 연석은 예매 전에 확인해요.\n밤의 여왕이 딸에게 복수를 명령하는 초고음 아리아와 두 사람이 한 음절씩 주고받는 파파파 이중창을 먼저 들어보세요.", [["공식 무대 사진·가격","https://www.sydneyoperahouse.com/opera-australia/2027-season/magic-flute"],["밤의 여왕 영상 검색","https://www.youtube.com/results?search_query=Queen+of+the+Night+Diana+Damrau"],["파파파 이중창 검색","https://www.youtube.com/results?search_query=Papageno+Papagena+Duet"]]],
     ["공연을 쉬면", "본다이에서 더 놀다가 19:30에 Wan’s Cantonese로 가요. 화요일 저녁은 킹스포드로 바꿔요. 수요일 19:30에도 공연이 있지만 투어가 늦어질 수 있어 헌터밸리를 쉬는 경우에만 추천해요."],
     ["오전엔 서핑도 가능해요", "해안길과 오션풀 대신 본다이 초보 강습 2시간을 잡으면 13시 점심을 살릴 수 있어요. 참고가 A$140, 강습 시각과 가격은 재확인이 필요해요.", "강습 알아보기", "", [["본다이 강습","https://letsgosurfing.com.au/lesson/bondi-surf-experience/"]]]
   ],
