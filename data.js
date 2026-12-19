@@ -134,7 +134,7 @@ self.TRIP = {
         { time: "14:30", title: "하버 걷기: 더 록스 → 오페라하우스 → 보타닉 가든 → 미시즈 매쿼리스 체어", place: ["rocks", "opera", "mrsmacquarie"] },
         { time: "16:45", title: "숙소 체크인 · 샤워 후 17:30 출발", place: "stay" },
         { time: "18:10", end: "19:10", title: "천문대 언덕 피크닉 · 돗자리 펴고 하버브리지 바라보기", place: "observatoryhill" },
-        { time: "19:30", title: "저녁: Wan's Cantonese (홍콩식 광둥 요리) · 예약 필요", place: "wans" },
+        { time: "19:30", title: "저녁: Wan's Cantonese (홍콩식 광둥 요리)", place: "wans" },
         { time: "21:00", title: "바: Maybe Sammy (워크인)", place: "maybesammy" }
       ]
     },
@@ -144,16 +144,16 @@ self.TRIP = {
       note: "왓슨스베이 · 본다이 · 저녁은 마술피리",
       items: [
         { time: "07:30", title: "숙소 출발 → 서큘러키 선착장", place: "circularquay", gather: "숙소 앞" },
-        { time: "08:15", title: "왓슨스베이행 페리 · 운항 시각에 맞춰 출발", place: "watsons", alt: ["페리 대신 쿠지 → 본다이 해안길 6km 걷기 (08:30~11:00)"] },
+        { time: "08:15", title: "왓슨스베이행 페리 · 운항 시각에 맞춰 출발", place: "watsons" },
         { time: "09:00", end: "10:00", title: "왓슨스베이 선착장 → 더 갭 전망대 → 갭 블러프 산책", place: ["thegap", "gapbluff"] },
         { time: "10:00", title: "380번 버스로 본다이 비치 이동 · 해변 산책", place: "bondi" },
-        { time: "11:15", title: "본다이 아이스버그 오션풀 수영", place: "icebergspool", alt: ["수영 대신 본다이 해변에서 파라솔 펴고 쉬기"] },
-        { time: "13:00", title: "점심: The Bergs Bistro · 예약 선택", place: "icebergs" },
+        { time: "11:15", title: "본다이 아이스버그 오션풀 수영", place: "icebergspool" },
+        { time: "13:00", title: "점심: The Bergs Bistro", place: "icebergs" },
         { time: "15:00", title: "본다이 해변에서 쉬기", place: "bondi" },
         {"time": "16:00", "title": "숙소 복귀 · 샤워", "place": "stay"},
         {"time": "17:30", "title": "서큘러키에서 가볍게 이른 저녁", "place": "circularquay"},
         {"time": "18:45", "title": "오페라하우스 도착 · 입장 준비", "place": "opera"},
-        {"time": "19:30", "title": "모차르트 〈마술피리〉 · 조앤 서덜랜드 극장 · Circle P14~16 (Door 25) · 예매 완료 (모바일 티켓은 민기 폰)", "place": "opera", "end": "22:20"},
+        {"time": "19:30", "title": "모차르트 〈마술피리〉 · 조앤 서덜랜드 극장 · Circle P14~16 (Door 25)", "place": "opera", "end": "22:20"},
         {"time": "22:20", "title": "공연 종료 후 숙소로", "place": "stay"}
       ]
     },
@@ -166,11 +166,11 @@ self.TRIP = {
         {"time": "11:00", "title": "카툼바 도착 · 에코포인트로 이동", "place": ""},
         {"time": "11:30", "title": "세 자매봉 전망대", "place": "echopoint"},
         {"time": "12:00", "title": "에코포인트 근처에서 가벼운 점심 후 시닉월드로 이동", "place": "echopoint"},
-        { time: "13:15", end: "15:30", title: "시닉월드 · 성인 3명 결제 완료 · 산악열차, 스카이웨이, 숲길과 케이블웨이", place: "scenicworld", alt: ["탑승 대신 클리프 워크 · 전망대 따라 걷기"] },
+        { time: "13:15", end: "15:30", title: "시닉월드 · 산악열차, 스카이웨이, 숲길과 케이블웨이", place: "scenicworld" },
         { time: "15:30", title: "루라 마을로 이동 · 택시 이용 예정", place: "" },
         {"time": "16:00", "title": "루라 마을 산책 · 영업 중인 카페에서 커피 한 잔", "place": ""},
         {"time": "17:00", "title": "기차로 시드니 복귀", "place": ""},
-        {"time": "19:30", "title": "저녁: Tapavino (셰리 + 스페인 타파스) · 3명 예약 완료", "place": "tapavino", "alt": ["피곤하면 숙소 근처 킹스포드 인도네시아 음식 (워크인)"]}
+        {"time": "19:30", "title": "저녁: Tapavino (셰리 + 스페인 타파스)", "place": "tapavino"}
       ]
     },
     {
@@ -185,21 +185,21 @@ self.TRIP = {
         { time: "15:30", title: "맨리 → 서큘러키 페리 탑승 목표 · 당일 시간표 확인", place: "manlyferry" },
         { time: "16:30", title: "그린스퀘어 숙소 도착 목표 · 샤워, 환복 및 휴식", place: "stay" },
         { time: "18:15", title: "숙소에서 모스만 차우더베이로 우버 출발", place: "lheritage" },
-        { time: "19:30", title: "저녁: L'Héritage (부야베스) · 일반 디너 3명 예약 완료", place: "lheritage" }
+        { time: "19:30", title: "저녁: L'Héritage (부야베스)", place: "lheritage" }
       ]
     },
     {
       date: "2027-02-11",
       label: "5일차",
-      note: "헌터밸리 · Boutique Tours (2/10 자리 없어 목요일로)",
+      note: "헌터밸리 · Boutique Tours",
       items: [
         {"time": "06:15", "title": "숙소 출발 · 센트럴역으로", "place": ""},
-        {"time": "07:00", "title": "헌터밸리 3명 예약 완료 · 투어 픽업 · 숙소 앞으로 요청해 둠 (안 되면 머큐어 시드니) · 정확한 시각·장소는 전날 밤 문자로 와요 · 5~10분 전 대기", "place": ""},
+        {"time": "07:00", "title": "헌터밸리 투어 픽업 · 숙소 앞으로 요청해 둠 (안 되면 머큐어 시드니) · 정확한 시각·장소는 전날 밤 문자로 와요 · 5~10분 전 대기", "place": ""},
         {"time": "10:30", "title": "부티크 와이너리 시음 · 세미용과 쉬라즈 비교", "place": ""},
         {"time": "12:00", "title": "카페 점심과 와인 한 잔 · 투어 포함", "place": ""},
         {"time": "13:30", "title": "다른 와이너리와 치즈 시음 · 하루 총 3곳 이상", "place": ""},
         {"time": "18:00", "title": "18:30까지 시내 복귀 예상 · 숙소 가는 길에 장보기", "place": ""},
-        {"time": "20:00", "title": "숙소에서 스테이크와 와인", "place": "stay", "alt": ["장보기 대신 킹스포드 인도네시아 식당 (Ayam Goreng 99 · Sedap Rasa, 워크인)"]}
+        {"time": "20:00", "title": "숙소에서 스테이크와 와인", "place": "stay"}
       ]
     },
     {
@@ -213,12 +213,12 @@ self.TRIP = {
         {"time": "13:00", "title": "NSW 주립미술관 또는 패딩턴 쇼핑", "place": ["artgallery", "paddington"]},
         { time: "14:45", title: "숙소에서 짐 1차 정리 · 수영복과 수건 챙기기", place: "stay" },
         { time: "15:20", title: "그린스퀘어역 → 센트럴역 환승 → 밀슨스 포인트역", place: "" },
-        { time: "16:00", end: "17:20", title: "노스 시드니 올림픽 풀 · 하버브리지 아래에서 수영 후 샤워", place: "northpool", alt: ["야외 풀 대관 시 루나파크 앞에서 하버브리지 전망을 보며 산책"] },
+        { time: "16:00", end: "17:20", title: "노스 시드니 올림픽 풀 · 하버브리지 아래에서 수영 후 샤워", place: "northpool" },
         { time: "17:20", title: "밀슨스 포인트 선착장 → 서큘러키 페리 · 오페라 바까지 도보", place: "circularquay" },
         { time: "18:00", title: "하버 전망 아페리티보 · 로제 한 잔", place: "operabar" },
-        { time: "19:15", end: "20:00", title: "춘절 차이나타운 산책 · 금요 야시장", place: "chinatownmarket", alt: ["야시장에서 간식과 길거리 음식 구경 · 저녁 식사는 따로"] },
-        { time: "20:00", title: "저녁 · Ho Jiak Haymarket (페낭식 말레이시아 음식) · 예약 필요", place: "hojiak" },
-        { time: "22:00", title: "바: Ramblin' Rascal Tavern (코냑·브랜디)", place: ["ramblin", "baxter", "mamak"] }
+        { time: "19:15", end: "20:00", title: "춘절 차이나타운 산책 · 금요 야시장", place: "chinatownmarket" },
+        { time: "20:00", title: "저녁 · Ho Jiak Haymarket (페낭식 말레이시아 음식)", place: "hojiak" },
+        { time: "22:00", title: "바: Ramblin' Rascal Tavern (코냑·브랜디)", place: "ramblin" }
       ]
     },
     {
@@ -300,7 +300,7 @@ self.TRIP = {
       en: "Tapavino Bulletin Place Sydney",
       short: "호주 최초의 셰리 바. 셰리 80종 이상 잔술",
       type: "타파스·셰리",
-      desc: "2012년 문을 연 호주 최초의 셰리 바예요. 불러틴 플레이스 골목 안에 있어요. 셰리를 80종 넘게 잔으로 팔고 스페인 타파스를 함께 내요. 로제·스페인 와인도 있어요. 일요일 휴무예요. 블루마운틴에서 돌아온 화요일 저녁에 시간 제한 없이 느긋하게 가요. 예약 권장. 식사형 대안: Balcon by Tapavino (CBD).",
+      desc: "2012년 문을 연 호주 최초의 셰리 바예요. 불러틴 플레이스 골목 안에 있어요. 셰리를 80종 넘게 잔으로 팔고 스페인 타파스를 함께 내요. 로제·스페인 와인도 있어요. 일요일 휴무예요. 블루마운틴에서 돌아온 화요일 저녁에 시간 제한 없이 느긋하게 가요.",
       image: "",
       menuTitle: "셰리 고르는 법",
       menu: [
@@ -322,7 +322,7 @@ self.TRIP = {
       image: ""
     },
     {
-      id: "coastalwalk",
+      id: "coastalwalk", archived: true,
       name: "쿠지 → 본다이 해안길",
       en: "Coogee to Bondi Coastal Walk",
       short: "약 6km, 브론테·클로벨리 오션풀 경유",
@@ -373,7 +373,7 @@ self.TRIP = {
       en: "Wan's Cantonese Darlinghurst",
       short: "홍콩식 광둥 요리. 전부 익힌 요리",
       type: "중식",
-      desc: "달링허스트(서리힐스 옆)의 홍콩식 광둥 레스토랑이에요. 광둥식 해산물 요리를 내요. 월·화 휴무라 첫날(일요일) 저녁에 가요. 복장은 스마트 캐주얼, 예약.",
+      desc: "달링허스트(서리힐스 옆)의 홍콩식 광둥 레스토랑이에요. 광둥식 해산물 요리를 내요. 월·화 휴무라 첫날(일요일) 저녁에 가요. 복장은 스마트 캐주얼이에요.",
       image: ""
     },
     {
@@ -453,7 +453,7 @@ self.TRIP = {
       credit: "사진: Dietmar Rabich, CC BY-SA 4.0 / 위키미디어 커먼즈"
     },
     {
-      id: "hernandez",
+      id: "hernandez", archived: true,
       name: "Bar Hernandez",
       en: "Bar Hernandez Potts Point",
       short: "베르무트 탭 + 짭짤한 안주",
@@ -462,7 +462,7 @@ self.TRIP = {
       image: ""
     },
     {
-      id: "sainteeloise",
+      id: "sainteeloise", archived: true,
       name: "Dear Sainte Éloise",
       en: "Dear Sainte Eloise Potts Point",
       short: "와인바 겸 레스토랑. 크루도 + 스테이크",
@@ -491,7 +491,7 @@ self.TRIP = {
       credit: "사진: Pavel Špindler, CC BY 3.0 / 위키미디어 커먼즈"
     },
     {
-      id: "ayamgoreng",
+      id: "ayamgoreng", archived: true,
       name: "Ayam Goreng 99",
       en: "Ayam Goreng 99 Kingsford",
       short: "20년 넘은 인도네시아 치킨 노포",
@@ -505,7 +505,7 @@ self.TRIP = {
       ]
     },
     {
-      id: "sedaprasa",
+      id: "sedaprasa", archived: true,
       name: "Sedap Rasa (대안)",
       en: "Sedap Rasa Kingsford",
       short: "드라이 렌당으로 유명",
@@ -545,7 +545,7 @@ self.TRIP = {
       en: "L'Heritage Chowder Bay Mosman",
       short: "물가 프렌치. 시그니처 부야베스",
       type: "프렌치",
-      desc: "모스만 차우더 베이 물가의 프렌치 비스트로예요. 부야베스가 시그니처 메뉴예요. 수~일 영업. 드라이에이징 스테이크도 있어요. 대안: Bistro Papillon (CBD, 부야베스).",
+      desc: "모스만 차우더 베이 물가의 프렌치 비스트로예요. 부야베스가 시그니처 메뉴예요. 수~일 영업. 드라이에이징 스테이크도 있어요.",
       image: "",
       menuTitle: "추천",
       menu: [
@@ -587,7 +587,7 @@ self.TRIP = {
       en: "Ho Jiak Haymarket",
       short: "페낭식 말레이시아. 맵기 센 편",
       type: "말레이시아",
-      desc: "준다 쿠 셰프의 말레이시아 식당이에요. 맵기가 현지 수준이라 처음이면 순하게 주문해요. 예약. 코냑 바까지 걸어서 가요.",
+      desc: "준다 쿠 셰프의 말레이시아 식당이에요. 맵기가 현지 수준이라 처음이면 순하게 주문해요. 코냑 바까지 걸어서 가요.",
       image: "",
       menuTitle: "추천",
       menu: [
@@ -607,7 +607,7 @@ self.TRIP = {
       image: ""
     },
     {
-      id: "baxter",
+      id: "baxter", archived: true,
       name: "The Baxter Inn (대안)",
       en: "The Baxter Inn Sydney",
       type: "바",
@@ -615,7 +615,7 @@ self.TRIP = {
       image: ""
     },
     {
-      id: "mamak",
+      id: "mamak", archived: true,
       name: "Mamak (야식)",
       en: "Mamak Haymarket",
       type: "말레이시아",
@@ -650,12 +650,25 @@ self.TRIP = {
     { ko: "추천해 주실 메뉴 있어요?", en: "What would you recommend?" }
   ],
 
+  bookings: [
+    { title: "미예약 식당", rows: [
+      ["2/7 일", "19:30", "Wan’s Cantonese", "첫날 저녁 · 예약 권장", "wans"],
+      ["2/8 월", "13:00", "The Bergs Bistro", "예약 선택 · 여권 지참", "icebergs"],
+      ["2/12 금", "20:00", "Ho Jiak Haymarket", "금요일 저녁 · 대기 가능", "hojiak"]
+    ] },
+    { title: "예약 완료", rows: [
+      ["2/6 토", "21:50", "젯스타 JQ48", "인천 1터미널 · 한국 시간"],
+      ["2/7 일", "15:00", "제틀랜드 숙소", "6박 · 12/31 결제 예정 · 체크인 전 짐 보관 문의", "stay"],
+      ["2/8 월", "19:30", "마술피리", "Door 25 · Circle P14–16 · 민기 휴대폰에 모바일 티켓", "opera"],
+      ["2/9 화", "13:15", "시닉월드", "Unlimited Discovery Pass · 성인 3명 · 13시 도착 목표", "scenicworld"],
+      ["2/9 화", "19:30", "Tapavino", "서큘러키 · 3명", "tapavino"],
+      ["2/10 수", "19:30", "L’Héritage", "일반 디너 3명 · 24시간 이내 취소 또는 노쇼 시 1인 A$50 부과 가능", "lheritage"],
+      ["2/11 목", "07:00", "헌터밸리 투어", "Boutique Tours · 3명 · 픽업 시각과 장소는 전날 밤 문자 확인"],
+      ["2/13 토", "11:40", "젯스타 JQ47", "시드니 1터미널 · 09:10 공항 도착 목표"]
+    ] }
+  ],
+
   checklist: [
-    "예약 완료 · 젯스타 왕복, 숙소 6박(12/31 결제 예정), 2/8 마술피리, 2/11 헌터밸리",
-    "식당 예약 완료 · 2/9 Tapavino · 2/10 L’Héritage (각 19:30, 3명)",
-    "예약할 식당 · 2/7 19:30 Wan’s Cantonese · 2/12 20:00 Ho Jiak Haymarket",
-    "예매 완료 · 2/9 13:15 시닉월드 Unlimited Discovery Pass · 성인 3명",
-    "예약 선택 · 2/8 13:00 The Bergs Bistro",
     "여권 (유효기간 6개월 이상)",
     "호주 ETA · 1명 승인, 나머지 2명 승인 여부 확인",
     "해외결제 카드 (비자·마스터. 아멕스는 수수료가 붙을 수 있어요)",
@@ -663,7 +676,7 @@ self.TRIP = {
     "선크림 SPF50, 모자, 선글라스",
     "3인용 돗자리 (천문대 언덕 피크닉)",
     "수영복, 래시가드 (오션풀·스노클)",
-    "편한 운동화 (해안길 6km, 블루마운틴)",
+    "편한 운동화 (해안 산책과 블루마운틴)",
     "어댑터 (호주는 I 타입, 八자 모양 콘센트)",
     "얇은 겉옷 (실내 에어컨, 블루마운틴 저녁)"
   ],
@@ -721,33 +734,5 @@ self.TRIP = {
     { title: "오션풀", body: "시드니 해안에는 바닷가 바위를 깎아 만든 바닷물 수영장이 수십 개 있어요. 파도가 수영장 안으로 넘쳐 들어오는 게 특징이에요. 본다이 아이스버그가 가장 유명해요." },
     { title: "오페라하우스 지붕", body: "덴마크 건축가 예른 웃손이 설계했어요. 지붕은 100만 장 넘는 타일로 덮여 있는데, 광택 있는 흰색과 무광 미색 두 가지가 섞여 있어요." },
     { title: "세 자매봉 전설", body: "블루마운틴의 세 바위는 원주민 전설 속 세 자매가 돌로 변한 모습이라고 해요. 산이 파랗게 보이는 건 유칼립투스 나무가 뿜는 기름 성분 때문이에요." }
-  ]
-};
-
-// 날짜별 논의안. 긴 설명은 마지막 배열 요소에서 펼칩니다.
-self.TRIP.ideas = {
-  "2027-02-07": [
-    ["첫날 저녁은 컨디션에 맞춰", "일요일이라 Tapavino(일요일 휴무) 대신 Wan’s Cantonese가 기본이에요. 일요일 할증이 붙을 수 있어요. 피곤하면 칵테일 바는 건너뛰어요."],
-    ["도착일에 춘절 분위기를 먼저 느끼고 싶다면", "2월 6일 저녁 개막 거리 축제는 비행 일정과 겹쳐요. 2월 7일 차이나타운 쪽 추가 행사가 발표되면 하버 산책 후 저녁을 Haymarket에서 보내는 대안으로 검토해요. 특별 행사 여부는 아직 확인되지 않았고 금요 야시장은 12일 기본 일정에 넣었어요.", "춘절 공식 행사 확인", "시드니 음력설 축제 전체 기간은 2월 6~20일이에요. 시청 앞 사자춤은 2월 10일 13:00·13:30에 예정되어 있지만 헌터밸리 기본 일정과 겹쳐요.", [["시드니시 춘절 행사 안내","https://whatson.cityofsydney.nsw.gov.au/guides/what-to-do-where-to-eat-sydney-lunar-festival"]]]
-  ],
-  "2027-02-08": [
-    ["마술피리 · 19:30–22:20", "파미나를 구하러 떠난 왕자 타미노와 새잡이 파파게노. 모험을 이어갈수록 누가 악당인지 헷갈리기 시작해요. 독일어 노래에 영어 대사, 영문·중문 간체 자막이 나와요. 휴식 1회 포함 170분이에요.", "E석 선택 · 좌석 가격과 하이라이트", "1인 F A$55 · E A$79 · D A$149 · C A$229 · B A$299 · A A$339 · 프리미엄 A$399 · 하우스 A$459. 공식 극장 예매 수수료는 주문당 A$8.95예요. E석 3장이라면 총 A$245.95예요. 자막 시야와 세 자리 연석은 예매 전에 확인해요.\n밤의 여왕이 딸에게 복수를 명령하는 초고음 아리아와 두 사람이 한 음절씩 주고받는 파파파 이중창을 먼저 들어보세요.", [["공식 무대 사진·가격","https://www.sydneyoperahouse.com/opera-australia/2027-season/magic-flute"],["밤의 여왕 영상 검색","https://www.youtube.com/results?search_query=Queen+of+the+Night+Diana+Damrau"],["파파파 이중창 검색","https://www.youtube.com/results?search_query=Papageno+Papagena+Duet"]]],
-    ["공연을 쉬면", "본다이에서 더 놀다가 서큘러키나 서리힐스에서 여유 있게 저녁을 먹어요. 수요일(맨리 날) 19:30에도 공연이 있지만 L'Héritage 저녁과 겹쳐요."],
-    ["오전엔 서핑도 가능해요", "해안길과 오션풀 대신 본다이 초보 강습 2시간을 잡으면 13시 점심을 살릴 수 있어요. 참고가 A$140, 강습 시각과 가격은 재확인이 필요해요.", "강습 알아보기", "", [["본다이 강습","https://letsgosurfing.com.au/lesson/bondi-surf-experience/"]]]
-  ],
-  "2027-02-11": [
-    ["헌터밸리 투어 4가지", "화이트는 세미용, 레드는 쉬라즈를 비교해 봐요. 모두 시드니 출발이고 Boutique Tours 2/11(목) 3인 예약 완료(할인 적용 A$717). 가격은 공개 요금 기준이에요."],
-    ["01  전용 차량 · Todd Tours", "08:00–18:30 · 3인 A$1,299부터, 1인 A$433부터. 점심과 시음료는 별도예요.", "맞춤 코스와 주정강화 와인", "숙소에서 출발해 티렐스 → 브로큰우드 → 포도밭 점심 → 드레이턴스 → 오드리 윌킨슨 순으로 요청하는 안이에요. 드레이턴스에서는 셰리 스타일의 아페라와 포트 스타일의 토니를 비교해 봐요. 방문지와 시음 종류는 업체 확인이 필요해요.", [["전용 투어","https://toddtours.au/tours/hunter-valley-wine-tour-day-trip-from-sydney"],["Drayton’s","https://draytonswines.com.au/"]]],
-    ["02  영어 소그룹 · Boutique Tours", "기본안 · 07:00–18:30 · 1인 A$249부터, 셋이 A$747부터. 와이너리 3곳 이상, 치즈와 점심, 와인 한 잔까지 포함해요.", "집결지와 방문 방식", "센트럴역 근처 머큐어 호텔 앞 07시 픽업이 편해요. 소규모 생산자를 중심으로 돌아서 방문지는 매번 달라져요.", [["투어 사진·가격","https://boutiquetoursaustralia.com.au/day-tours-sydney/hunter-valley-wine/"]]],
-    ["03  한국어 소그룹 · 고호주", "07:20 출발 · 약 10시간. 와이너리 3곳 시음 포함, 점심 별도. 성인 요금과 최소 출발 인원은 확인이 필요해요.", "방문지와 차량", "5~14인승 차량으로 헝거포드 힐, 오드리 윌킨슨과 현지 추천 한 곳을 돌아요. 야생 캥거루를 만날 수도 있어요. 월·수·토 운영이에요.", [["마이리얼트립","https://experiences.myrealtrip.com/products/3898406"]]],
-    ["04  한국어 단체 · 하이호주", "08:00–17:00. 1인 A$170, 셋이 A$510. 두 곳 시음 포함, 점심은 따로 잡아요.", "모객 조건과 다른 단체 상품", "07:50 리지스 월드스퀘어 앞 집결 예정. 오드리 윌킨슨과 맥기건, 초콜릿 숍을 돌아요. 월·수·금·일 운영, 최소 4명이라 한 명 이상 더 모여야 해요. 차량 크기는 미정이에요. 규모가 큰 편인 Mate Tours는 최대 23명, 07–19시, 3곳 시음과 피크닉을 포함해 A$189, 점심 포함 A$221이에요.", [["하이호주","https://hihojoo.com/t-tours/item_view.php?product_idx=1424"],["Mate Tours","https://matetours.com.au/day-trips/hunter-valley/"]]],
-    ["와이너리를 건너뛰면", "오늘은 시내 관광과 휴식에 쓰거나 포츠포인트에서 저녁을 먹어요."]
-  ],
-  "2027-02-10": [
-    ["스노클링 대신 서핑이나 해변 휴식", "맨리 입문 강습은 90분, 참고가 A$85부터예요. 강습 시간과 가격은 다시 확인해요. 둘 다 하려면 오후 노스헤드 산책을 빼고, 쉬고 싶으면 셸리비치에서 점심까지 느긋하게 보내요."]
-  ],
-  "2027-02-12": [
-    ["춘절 차이나타운 · 금요 야시장", "2월 12일 저녁 기본안이에요. 하버에서 한 잔 마신 뒤 차이나타운으로 이동해 19:15부터 야시장과 거리를 둘러보고, 20시에 Ho Jiak Haymarket에서 저녁을 먹어요. 야시장은 금요일 17~22시 운영, 무료예요. 춘절 특별 공연은 아직 확인되지 않았어요.", "위치와 행사 재확인", "현재 야시장은 Hay St와 Harbour St 교차로(Paddy’s Markets 정류장 옆)에서 열리지만 2027년 Dixon St 복귀 예정이라 방문 전에 공식 안내를 확인해요. 거리 축제 본행사는 2월 6일이라 놓치지만, 음력설 축제 기간은 2월 20일까지예요.", [["야시장 운영 및 위치","https://www.chinatownmarkets.com.au/visit"],["시드니시 춘절 행사","https://whatson.cityofsydney.nsw.gov.au/guides/what-to-do-where-to-eat-sydney-lunar-festival"]]],
-    ["저녁엔 포츠포인트로", "하버와 차이나타운 대신 17:30 Bar Hernandez에서 베르무트 한 잔, 19:30 Dear Sainte Éloise에서 스테이크와 와인을 즐겨요. 날생선을 피하면 익힌 메뉴를 골라요."]
   ]
 };

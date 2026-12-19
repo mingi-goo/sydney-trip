@@ -373,12 +373,8 @@
             '<span class="kv-sub">' + txt(T.returnFlight.meet) + "</span></dd>"
           : "") +
         "</dl></section>" +
-        '<section class="card"><p class="eyebrow accent">여행 일정 논의 중</p><p class="plan-copy">월요일엔 마술피리, 화요일엔 블루마운틴, 수요일엔 헌터밸리로 가요. 쿼카를 만나는 두 가지 방법도 날짜별로 적어뒀어요.</p><button class="btn primary" type="button" data-tab="schedule">일정과 대안 보기</button></section>' +
-        mapCard() + areasCard() +
-        weatherCard(t, "before") +
-        '<section class="card"><p class="eyebrow">준비물</p><ul class="plain-list">' +
-        T.checklist.map(function (x) { return "<li>" + txt(x) + "</li>"; }).join("") +
-        "</ul></section>";
+        '<div class="btn-row"><button class="btn primary" type="button" data-tab="schedule">확정 일정</button><button class="btn" type="button" data-tab="bookings">예약 보기</button></div>' +
+        weatherCard(t, "before");
     } else if (s.mode === "after") {
       html +=
         '<section class="card now-card farewell">' +
@@ -393,7 +389,6 @@
           '<p class="eyebrow accent">지금</p>' +
           '<h1 class="now-title">' + esc(s.current.item.title) + "</h1>" +
           '<p class="now-time">' + timeText(s.current) + "</p>" +
-          ((s.current.item.alt || []).length ? '<ul class="plain-list now-alt">' + s.current.item.alt.map(function (x) { return "<li>대안 · " + esc(x) + "</li>"; }).join("") + "</ul>" : "") +
           (ids.length ? '<div class="btn-row"><button type="button" class="btn primary" data-goplace="' + esc(ids.join(",")) + '">장소 보기</button></div>' : "") +
           "</section>";
       } else if (s.moving) {
@@ -421,42 +416,34 @@
           '<p class="gather-time">' + relDay(s.gather.start, t) + " " + timeText(s.gather) + "</p>" +
           '<p class="gather-place">' + txt(s.gather.item.gather) + "</p></section>";
       }
-      html += weatherCard(t, "during") + mapCard() + areasCard();
+      html += weatherCard(t, "during");
     }
     $("#tab-now").innerHTML = html;
     if (s.mode !== "after") loadWeather();
   }
 
   // ───────── 일정 탭 ─────────
-  var expandedIdeas = new Set();
-  $("#tab-schedule").addEventListener("toggle", function (ev) {
-    var key = ev.target.dataset.idea;
-    if (key) expandedIdeas[ev.target.open ? "add" : "delete"](key);
-  }, true);
-
-  function dayIdeas(day) {
-    var rows = (T.ideas || {})[day.date];
-    if (!rows) return "";
-    return '<aside class="ideas"><h3>함께 볼 정보와 대안</h3>' + rows.map(function (row, i) {
-      var key = day.date + "-" + i;
-      var body = "<h4>" + esc(row[0]) + "</h4><p>" + esc(row[1]) + "</p>";
-      if (row[2]) {
-        body += '<details data-idea="' + key + '"' + (expandedIdeas.has(key) ? ' open' : '') +
-          '><summary>' + esc(row[2]) + '</summary>' +
-          (row[3] ? '<p>' + esc(row[3]) + '</p>' : '') +
-          row[4].map(function (link) {
-            return '<a href="' + esc(link[1]) + '" target="_blank" rel="noopener noreferrer">' + esc(link[0]) + ' ↗</a>';
-          }).join("") + '</details>';
-      }
-      return '<div>' + body + '</div>';
-    }).join("") + "</aside>";
+  function renderBookings() {
+    var html = '<h1 class="page-title">예약</h1>';
+    (T.bookings || []).forEach(function (group) {
+      html += '<h2 class="section-title">' + esc(group.title) + ' · ' + group.rows.length + '</h2><section class="card">';
+      group.rows.forEach(function (row) {
+        var linked = row[4] && unlocked(placeById[row[4]]);
+        html += (linked ? '<button type="button" class="booking-row" data-goplace="' + esc(row[4]) + '">' : '<div class="booking-row">') +
+          '<time>' + esc(row[0]) + '<small>' + esc(row[1]) + '</small></time>' +
+          '<span><b>' + esc(row[2]) + '</b><small>' + esc(row[3]) + '</small></span>' +
+          (linked ? '<i aria-hidden="true">›</i></button>' : '</div>');
+      });
+      html += '</section>';
+    });
+    $("#tab-bookings").innerHTML = html;
   }
 
   function renderSchedule() {
     var t = now();
     var s = status(t);
     var curEntry = s.mode === "during" ? s.current : null;
-    var html = '<h1 class="page-title" style="cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none">일정</h1><p class="day-note">논의 중 · 기본 일정 아래에 다른 코스와 비용을 모았어요. 공연과 투어는 예약 전이에요.</p>';
+    var html = '<h1 class="page-title" style="cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none">확정 일정</h1>';
     T.days.forEach(function (day, di) {
       html +=
         '<section class="day" id="day-' + di + '">' +
@@ -481,14 +468,14 @@
           '<span class="slot-time">' + time + "</span>" +
           '<span class="slot-title">' + (tags ? tags + "<br>" : "") + esc(it.title) +
           shorts.map(function (x) { return '<span class="slot-desc">' + esc(x) + "</span>"; }).join("") +
-          (it.alt || []).map(function (x) { return '<span class="slot-desc slot-alt">대안 · ' + esc(x) + "</span>"; }).join("") + "</span>" +
+          "</span>" +
           '<span class="slot-go" aria-hidden="true">' + (ids.length ? "›" : "") + "</span>" +
           (pic ? '<img class="slot-photo" src="' + esc(pic.image) + '" alt="' + esc(pic.name) + '" loading="lazy" onerror="this.remove()">' : "");
         html += ids.length
           ? '<li><button type="button" class="' + cls + '" id="slot-' + i + '" data-goplace="' + esc(ids.join(",")) + '">' + inner + "</button></li>"
           : '<li><div class="' + cls + '" id="slot-' + i + '">' + inner + "</div></li>";
       });
-      html += "</ul>" + dayIdeas(day) + "</section>";
+      html += "</ul></section>";
     });
     $("#tab-schedule").innerHTML = html;
   }
@@ -503,9 +490,9 @@
     return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
   }
   function renderPlaces() {
-    var html = '<h1 class="page-title">장소</h1>';
+    var html = '<h1 class="page-title">장소</h1>' + mapCard() + areasCard();
     T.places.forEach(function (p) {
-      if (!unlocked(p)) return;
+      if (!unlocked(p) || p.archived) return;
       var hasEn = !isTbd(p.en);
       html +=
         '<article class="card place" id="place-' + esc(p.id) + '">' +
@@ -689,7 +676,7 @@
   var current = "now";
   function showTab(name, opts) {
     current = name;
-    ["now", "schedule", "places", "more"].forEach(function (n) {
+    ["now", "schedule", "bookings", "places", "more"].forEach(function (n) {
       $("#tab-" + n).hidden = n !== name;
       var b = $('.tabbar [data-tab="' + n + '"]');
       if (n === name) b.setAttribute("aria-current", "page");
@@ -697,6 +684,7 @@
     });
     if (name === "now") renderNow();
     if (name === "schedule") renderSchedule();
+    if (name === "bookings") renderBookings();
     if (!opts || !opts.keepScroll) window.scrollTo(0, 0);
     if (name === "schedule") {
       var cur = $("#tab-schedule .slot.current") || $("#day-" + (status(now()).dayIndex || 0));
