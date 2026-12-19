@@ -153,7 +153,7 @@ self.TRIP = {
         {"time": "16:00", "title": "숙소 복귀 · 샤워", "place": "stay"},
         {"time": "17:30", "title": "서큘러키에서 가볍게 이른 저녁", "place": "circularquay"},
         {"time": "18:45", "title": "오페라하우스 도착 · 입장 준비", "place": "opera"},
-        {"time": "19:30", "title": "모차르트 〈마술피리〉 · 조앤 서덜랜드 극장 · E석", "place": "opera", "end": "22:20"},
+        {"time": "19:30", "title": "모차르트 〈마술피리〉 · 조앤 서덜랜드 극장 · Circle P열 E석 · 예매 완료 (모바일 티켓은 민기 폰)", "place": "opera", "end": "22:20"},
         {"time": "22:20", "title": "공연 종료 후 숙소로", "place": "stay"}
       ]
     },
