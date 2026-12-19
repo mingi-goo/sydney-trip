@@ -134,7 +134,7 @@ self.TRIP = {
         { time: "14:30", title: "하버 걷기: 더 록스 → 오페라하우스 → 보타닉 가든 → 미시즈 매쿼리스 체어", place: ["rocks", "opera", "mrsmacquarie"] },
         { time: "16:45", title: "숙소 체크인 · 샤워 후 17:30 출발", place: "stay" },
         { time: "18:10", end: "19:10", title: "천문대 언덕 피크닉 · 돗자리 펴고 하버브리지 바라보기", place: "observatoryhill" },
-        { time: "19:30", title: "저녁: Wan's Cantonese (홍콩식 광둥 요리)", place: "wans" },
+        { time: "19:30", title: "저녁: Wan's Cantonese (홍콩식 광둥 요리) · 예약 필요", place: "wans" },
         { time: "21:00", title: "바: Maybe Sammy (워크인)", place: "maybesammy" }
       ]
     },
@@ -148,7 +148,7 @@ self.TRIP = {
         { time: "09:00", end: "10:00", title: "왓슨스베이 선착장 → 더 갭 전망대 → 갭 블러프 산책", place: ["thegap", "gapbluff"] },
         { time: "10:00", title: "380번 버스로 본다이 비치 이동 · 해변 산책", place: "bondi" },
         { time: "11:15", title: "본다이 아이스버그 오션풀 수영", place: "icebergspool", alt: ["수영 대신 본다이 해변에서 파라솔 펴고 쉬기"] },
-        { time: "13:00", title: "점심: The Bergs Bistro", place: "icebergs" },
+        { time: "13:00", title: "점심: The Bergs Bistro · 예약 선택", place: "icebergs" },
         { time: "15:00", title: "본다이 해변에서 쉬기", place: "bondi" },
         {"time": "16:00", "title": "숙소 복귀 · 샤워", "place": "stay"},
         {"time": "17:30", "title": "서큘러키에서 가볍게 이른 저녁", "place": "circularquay"},
@@ -166,11 +166,11 @@ self.TRIP = {
         {"time": "11:00", "title": "카툼바 도착 · 에코포인트로 이동", "place": ""},
         {"time": "11:30", "title": "세 자매봉 전망대", "place": "echopoint"},
         {"time": "12:00", "title": "에코포인트 근처에서 가벼운 점심 후 시닉월드로 이동", "place": "echopoint"},
-        { time: "13:00", end: "15:30", title: "시닉월드 · 산악열차, 스카이웨이, 숲길과 케이블웨이", place: "scenicworld", alt: ["탑승 대신 클리프 워크 · 전망대 따라 걷기"] },
+        { time: "13:00", end: "15:30", title: "시닉월드 · 예매 필요 · 산악열차, 스카이웨이, 숲길과 케이블웨이", place: "scenicworld", alt: ["탑승 대신 클리프 워크 · 전망대 따라 걷기"] },
         { time: "15:30", title: "루라 마을로 이동 · 택시 이용 예정", place: "" },
         {"time": "16:00", "title": "루라 마을 산책 · 영업 중인 카페에서 커피 한 잔", "place": ""},
         {"time": "17:00", "title": "기차로 시드니 복귀", "place": ""},
-        {"time": "19:30", "title": "저녁: Tapavino (셰리 + 스페인 타파스) · 느긋하게", "place": "tapavino", "alt": ["피곤하면 숙소 근처 킹스포드 인도네시아 음식 (워크인)"]}
+        {"time": "19:30", "title": "저녁: Tapavino (셰리 + 스페인 타파스) · 3명 예약 완료", "place": "tapavino", "alt": ["피곤하면 숙소 근처 킹스포드 인도네시아 음식 (워크인)"]}
       ]
     },
     {
@@ -181,9 +181,11 @@ self.TRIP = {
         { time: "09:00", title: "서큘러키 → 맨리 페리 (약 30분)", place: "manlyferry", gather: "서큘러키 3번 부두" },
         { time: "10:00", title: "셸리비치 스노클 (장비 대여)", place: "shelly" },
         { time: "12:30", title: "점심: 맨리 코르소", place: "manly" },
-        { time: "14:00", title: "노스헤드 전망대 또는 맨리 워크 일부", place: "" },
-        { time: "17:00", title: "페리로 복귀 · 숙소 정비", place: "" },
-        { time: "19:30", title: "저녁: L'Héritage (부야베스) · 우버로 이동", place: "lheritage" }
+        { time: "13:30", title: "노스헤드 전망대 또는 맨리 워크 일부 · 15:15까지 맨리 부두 복귀", place: "" },
+        { time: "15:30", title: "맨리 → 서큘러키 페리 탑승 목표 · 당일 시간표 확인", place: "manlyferry" },
+        { time: "16:30", title: "그린스퀘어 숙소 도착 목표 · 샤워, 환복 및 휴식", place: "stay" },
+        { time: "18:15", title: "숙소에서 모스만 차우더베이로 우버 출발", place: "lheritage" },
+        { time: "19:30", title: "저녁: L'Héritage (부야베스) · 일반 디너 3명 예약 완료", place: "lheritage" }
       ]
     },
     {
@@ -192,7 +194,7 @@ self.TRIP = {
       note: "헌터밸리 · Boutique Tours (2/10 자리 없어 목요일로)",
       items: [
         {"time": "06:15", "title": "숙소 출발 · 센트럴역으로", "place": ""},
-        {"time": "07:00", "title": "투어 픽업 · 숙소 앞으로 요청해 둠 (안 되면 머큐어 시드니) · 정확한 시각·장소는 전날 밤 문자로 와요 · 5~10분 전 대기", "place": ""},
+        {"time": "07:00", "title": "헌터밸리 3명 예약 완료 · 투어 픽업 · 숙소 앞으로 요청해 둠 (안 되면 머큐어 시드니) · 정확한 시각·장소는 전날 밤 문자로 와요 · 5~10분 전 대기", "place": ""},
         {"time": "10:30", "title": "부티크 와이너리 시음 · 세미용과 쉬라즈 비교", "place": ""},
         {"time": "12:00", "title": "카페 점심과 와인 한 잔 · 투어 포함", "place": ""},
         {"time": "13:30", "title": "다른 와이너리와 치즈 시음 · 하루 총 3곳 이상", "place": ""},
@@ -215,7 +217,7 @@ self.TRIP = {
         { time: "17:20", title: "밀슨스 포인트 선착장 → 서큘러키 페리 · 오페라 바까지 도보", place: "circularquay" },
         { time: "18:00", title: "하버 전망 아페리티보 · 로제 한 잔", place: "operabar" },
         { time: "19:15", end: "20:00", title: "춘절 차이나타운 산책 · 금요 야시장", place: "chinatownmarket", alt: ["야시장에서 간식과 길거리 음식 구경 · 저녁 식사는 따로"] },
-        { time: "20:00", title: "저녁 · Ho Jiak Haymarket (페낭식 말레이시아 음식)", place: "hojiak" },
+        { time: "20:00", title: "저녁 · Ho Jiak Haymarket (페낭식 말레이시아 음식) · 예약 필요", place: "hojiak" },
         { time: "22:00", title: "바: Ramblin' Rascal Tavern (코냑·브랜디)", place: ["ramblin", "baxter", "mamak"] }
       ]
     },
@@ -649,8 +651,13 @@ self.TRIP = {
   ],
 
   checklist: [
+    "예약 완료 · 젯스타 왕복, 숙소 6박(12/31 결제 예정), 2/8 마술피리, 2/11 헌터밸리",
+    "식당 예약 완료 · 2/9 Tapavino · 2/10 L’Héritage (각 19:30, 3명)",
+    "예약할 식당 · 2/7 19:30 Wan’s Cantonese · 2/12 20:00 Ho Jiak Haymarket",
+    "예매할 입장권 · 2/9 13:00 시닉월드",
+    "예약 선택 · 2/8 13:00 The Bergs Bistro",
     "여권 (유효기간 6개월 이상)",
-    "호주 ETA — 각자 'Australian ETA' 앱으로 신청 (출국 전 꼭!)",
+    "호주 ETA · 1명 승인, 나머지 2명 승인 여부 확인",
     "해외결제 카드 (비자·마스터. 아멕스는 수수료가 붙을 수 있어요)",
     "eSIM 또는 로밍",
     "선크림 SPF50, 모자, 선글라스",
