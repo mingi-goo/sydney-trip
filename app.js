@@ -582,6 +582,11 @@
     html += '<h2 class="section-title">알아둘 점</h2><section class="card"><ul class="plain-list">' +
       T.tips.map(function (x) { return "<li>" + txt(x) + "</li>"; }).join("") + "</ul></section>";
 
+    if (T.settlement && T.settlement.length) {
+      html += '<h2 class="section-title">정산 (민기가 먼저 낸 것)</h2><section class="card"><ul class="plain-list">' +
+        T.settlement.map(function (x) { return "<li>" + txt(x) + "</li>"; }).join("") + "</ul></section>";
+    }
+
     if (T.airportGuide && T.airportGuide.length) {
       html += '<h2 class="section-title">공항 안내</h2>';
       T.airportGuide.forEach(function (g) {
