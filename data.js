@@ -148,7 +148,7 @@ self.TRIP = {
         { time: "09:00", end: "10:00", title: "왓슨스베이 선착장 → 더 갭 전망대 → 갭 블러프 산책", place: ["thegap", "gapbluff"] },
         { time: "10:00", title: "380번 버스로 본다이 비치 이동 · 해변 산책", place: "bondi" },
         { time: "11:15", title: "본다이 아이스버그 오션풀 수영", place: "icebergspool", alt: ["수영 대신 본다이 해변에서 파라솔 펴고 쉬기"] },
-        { time: "13:00", title: "점심: Icebergs Dining Room", place: "icebergs" },
+        { time: "13:00", title: "점심: The Bergs Bistro", place: "icebergs" },
         { time: "15:00", title: "본다이 해변에서 쉬기", place: "bondi" },
         {"time": "16:00", "title": "숙소 복귀 · 샤워", "place": "stay"},
         {"time": "17:30", "title": "서큘러키에서 가볍게 이른 저녁", "place": "circularquay"},
@@ -349,18 +349,12 @@ self.TRIP = {
     },
     {
       id: "icebergs",
-      name: "Icebergs Dining Room",
-      en: "Icebergs Dining Room and Bar Bondi",
-      short: "오션풀 위 통유리 이탈리안. 예약",
+      name: "The Bergs Bistro",
+      en: "The Bergs Bistro, Bondi Icebergs Club, 1 Notts Avenue, Bondi Beach",
+      short: "본다이 해변과 오션풀이 보이는 비스트로",
       type: "식당",
-      desc: "오션풀 바로 위 통유리 레스토랑이에요. 1인 약 A$130~170. 실내는 스마트 캐주얼이라 수영 끝나면 옷 갈아입고 신발 신고 가요. 창가 자리는 2~3주 전에 예약해요. 캐주얼 대안: North Bondi Fish (피시 타코, 사시미).",
-      image: "",
-      menuTitle: "고를 때",
-      menu: [
-        { en: "Crudo", ko: "크루도", desc: "날생선을 올리브유·시트러스로 버무린 전채예요.", image: "" },
-        { en: "Grilled fish of the day", ko: "오늘의 생선 구이", desc: "", image: "" },
-        { en: "Pasta", ko: "파스타", desc: "", image: "" }
-      ]
+      desc: "수영을 마치고 Notts Avenue 쪽 클럽 입구로 들어가요. 입장할 때 각자 여권을 보여 주세요. 점심 예산은 1인 A$30~40 정도로 잡았어요. 온라인 예약이 가능해요.",
+      image: ""
     },
     {
       id: "bondi",
