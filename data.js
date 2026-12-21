@@ -652,9 +652,9 @@ self.TRIP = {
 
   bookings: [
     { title: "미예약 식당", rows: [
-      ["2/7 일", "19:30", "Wan’s Cantonese", "첫날 저녁 · 예약 권장", "wans"],
+      ["2/7 일", "19:30", "Wan’s Cantonese", "첫날 저녁 · 예약 권고 · 출발 1~2주 전쯤 예약", "wans"],
       ["2/8 월", "13:00", "The Bergs Bistro", "예약 선택 · 여권 지참", "icebergs"],
-      ["2/12 금", "20:00", "Ho Jiak Haymarket", "금요일 저녁 · 대기 가능", "hojiak"]
+      ["2/12 금", "20:00", "Ho Jiak Haymarket", "금요일 저녁 · 예약 권고 · 도착 후 예약해도 돼요", "hojiak"]
     ] },
     { title: "예약 완료", rows: [
       ["2/6 토", "21:50", "젯스타 JQ48", "인천 1터미널 · 한국 시간 · 항공권은 각자 결제 (공동 정산 제외)"],
