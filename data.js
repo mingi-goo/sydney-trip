@@ -185,8 +185,8 @@ self.TRIP = {
           items: [
             { time: "09:00", title: "서큘러키 → 타롱가 페리 (약 12분)", place: "taronga", gather: "서큘러키 선착장 · 부두는 당일 안내판 확인" },
             { time: "09:30", title: "타롱가 동물원 · 점심까지", place: "taronga" },
-            { time: "13:30", title: "밀슨스 포인트로 우버 이동", place: "milsons" },
-            { time: "14:00", title: "하버브리지 보며 커피 (노스 시드니)", place: "milsons" },
+            { time: "13:30", title: "노스 시드니 수영장으로 우버 이동", place: "northpool" },
+            { time: "14:00", title: "수영장 카페 Grandstand Kiosk · 하버브리지 보며 커피", place: "northpool" },
             { time: "15:15", title: "기차로 숙소 복귀", place: "stay" },
             { time: "16:15", title: "숙소 도착 목표 · 샤워, 환복 및 휴식", place: "stay" },
             { time: "18:15", title: "숙소에서 모스만 차우더베이로 우버 출발", place: "lheritage" },
@@ -226,15 +226,15 @@ self.TRIP = {
     {
       date: "2027-02-12",
       label: "6일차",
-      note: "피시마켓 · 하버브리지 수영 · 춘절 차이나타운",
+      note: "피시마켓 · 하버브리지 커피 · 춘절 차이나타운",
       items: [
         {"time": "08:30", "title": "피시마켓 · 흰살 회 또는 익힌 새우와 피시앤칩스", "place": "fishmarket"},
         {"time": "10:30", "title": "이른 점심 · Tam Jiak", "place": "tamjiak"},
         {"time": "11:30", "title": "피어몬트에서 바랑가루까지 물가 산책", "place": "barangaroo"},
         {"time": "13:00", "title": "NSW 주립미술관 또는 패딩턴 쇼핑", "place": ["artgallery", "paddington"]},
-        { time: "14:45", title: "숙소에서 짐 1차 정리 · 수영복과 수건 챙기기", place: "stay" },
+        { time: "14:45", title: "숙소에서 짐 1차 정리", place: "stay" },
         { time: "15:20", title: "그린스퀘어역 → 센트럴역 환승 → 밀슨스 포인트역", place: "" },
-        { time: "16:00", end: "17:20", title: "노스 시드니 올림픽 풀 · 하버브리지 아래에서 수영 후 샤워", place: "northpool" },
+        { time: "16:00", end: "17:00", title: "노스 시드니 수영장 카페 · 하버브리지 보며 커피 (2/10 A안이면 생략)", place: "northpool" },
         { time: "17:20", title: "밀슨스 포인트 선착장 → 서큘러키 페리 · 오페라 바까지 도보", place: "circularquay" },
         { time: "18:00", title: "하버 전망 아페리티보 · 로제 한 잔", place: "operabar" },
         { time: "19:15", end: "20:00", title: "춘절 차이나타운 산책 · 금요 야시장", place: "chinatownmarket" },
@@ -354,10 +354,10 @@ self.TRIP = {
     },
     {
       id: "northpool",
-      name: "노스 시드니 올림픽 풀",
+      name: "노스 시드니 수영장 카페 (Grandstand Kiosk)",
       en: "North Sydney Olympic Pool",
-      type: "수영",
-      desc: "루나파크 옆 하버브리지가 바로 보이는 50m 야외 온수풀이에요. 성인 1회 A$11 기준. 학교 대회로 야외 풀을 대관할 수 있어 방문 전 수영장 홈페이지에서 레인 현황을, 교통 앱에서 돌아갈 페리 시간을 확인해요. 수건과 갈아입을 옷을 챙겨요.",
+      type: "커피",
+      desc: "하버브리지 바로 아래 노스 시드니 올림픽 풀 안의 카페예요. 3층 관람석 쪽이고 실내석과 야외석이 있어요. 커피만 마시면 입장료가 없어요. 수영복 차림이거나 수영 가방을 들고 있으면 무료로 못 들어가요. 마감 시각은 가기 전에 수영장 홈페이지에서 확인해요.",
       image: "",
       credit: ""
     },
@@ -540,14 +540,6 @@ self.TRIP = {
       en: "Taronga Zoo Sydney",
       type: "동물원",
       desc: "서큘러키에서 페리로 약 12분 걸리는 항구 언덕의 동물원이에요. 코알라를 볼 수 있고, 캥거루와 왈라비가 있는 구역을 직접 걸어요. 2월은 9시 30분~17시에 열어요. 입장권은 온라인이 현장보다 싸요(성인 A$51.30부터). 2월 10일 A안이에요.",
-      image: ""
-    },
-    {
-      id: "milsons",
-      name: "밀슨스 포인트",
-      en: "Milsons Point Sydney",
-      type: "산책 · 커피",
-      desc: "하버브리지 북쪽 끝 동네예요. 다리와 오페라하우스를 건너편에서 바라볼 수 있어요. 2월 10일 A안에서 커피 마시며 쉬는 곳이에요. 카페는 그날 문 연 곳으로 골라요.",
       image: ""
     },
     {
