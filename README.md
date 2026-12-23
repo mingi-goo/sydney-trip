@@ -7,6 +7,7 @@
 | 바꾸고 싶은 것 | `data.js`에서 찾을 곳 |
 | --- | --- |
 | 일정 시각·내용 | `days:`의 `items` |
+| A안·B안 나란히 보기 | 그날의 `items` 대신 `plans: [ { label, name, items } ]` |
 | 식당·장소 설명 | `places:`의 `desc` |
 | 구글 지도 검색어 | 각 장소의 `en` |
 | 메뉴 | `menu: [ { en, ko, desc, image } ]` |

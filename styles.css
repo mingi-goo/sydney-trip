@@ -185,6 +185,23 @@ button.slot:active { background: var(--press); }
 .slot.past { opacity: .4; }
 .slot.current { background: var(--brand-weak); }
 .slot.current .slot-time { color: var(--brand); }
+/* A안·B안: 하루를 세로로 반 나눔 */
+.plans { display: grid; grid-template-columns: 1fr 1fr; margin-top: 12px; background: var(--surface); border-radius: var(--r-3xl); overflow: hidden; }
+.plan { min-width: 0; }
+.plan + .plan { border-left: 1px solid var(--line); }
+.plan-head { padding: 14px 12px; font-size: 16px; font-weight: 700; line-height: 1.35; background: var(--brand-weak); }
+.plan-head b { display: block; font-size: 20px; color: var(--brand); }
+.plan-slots { list-style: none; padding: 0; margin: 0; }
+.plan-slots li { border-top: 1px solid var(--line); }
+.plan-slot { display: block; width: 100%; min-height: 56px; padding: 12px; margin: 0; background: transparent; border: 0; border-radius: 0; font: inherit; color: inherit; text-align: left; }
+button.plan-slot { cursor: pointer; }
+button.plan-slot:active { background: var(--press); }
+.plan-title { display: block; margin-top: 2px; font-size: 16px; font-weight: 600; line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere; }
+.plan-slot.past { opacity: .4; }
+.plan-slot.current { background: var(--brand-weak); }
+.plan-slot.current .slot-time { color: var(--brand); }
+.now-title, .next-title { white-space: pre-line; }
+
 .tag {
   display: inline-flex; align-items: center; height: 24px;
   font-size: 13px; font-weight: 700; line-height: 1;
