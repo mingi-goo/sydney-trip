@@ -176,16 +176,37 @@ self.TRIP = {
     {
       date: "2027-02-10",
       label: "4일차",
-      note: "맨리 · 부야베스",
-      items: [
-        { time: "09:00", title: "서큘러키 → 맨리 페리 (약 30분)", place: "manlyferry", gather: "서큘러키 3번 부두" },
-        { time: "10:00", title: "셸리비치 스노클 (장비 대여)", place: "shelly" },
-        { time: "12:30", title: "점심: 맨리 코르소", place: "manly" },
-        { time: "13:30", title: "노스헤드 전망대 또는 맨리 워크 일부 · 15:15까지 맨리 부두 복귀", place: "" },
-        { time: "15:30", title: "맨리 → 서큘러키 페리 탑승 목표 · 당일 시간표 확인", place: "manlyferry" },
-        { time: "16:30", title: "그린스퀘어 숙소 도착 목표 · 샤워, 환복 및 휴식", place: "stay" },
-        { time: "18:15", title: "숙소에서 모스만 차우더베이로 우버 출발", place: "lheritage" },
-        { time: "19:30", title: "저녁: L'Héritage (부야베스)", place: "lheritage" }
+      note: "A안과 B안 중에 고르는 날이에요. 저녁 예약은 같아요.",
+      // plans: 화면을 세로로 반 나눠 나란히 보여줍니다. 하나로 정해지면 고른 안의 items만 남기고 plans를 지웁니다.
+      plans: [
+        {
+          label: "A안",
+          name: "타롱가 동물원",
+          items: [
+            { time: "09:00", title: "서큘러키 → 타롱가 페리 (약 12분)", place: "taronga", gather: "서큘러키 선착장 · 부두는 당일 안내판 확인" },
+            { time: "09:30", title: "타롱가 동물원 · 점심까지", place: "taronga" },
+            { time: "13:30", title: "밀슨스 포인트로 우버 이동", place: "milsons" },
+            { time: "14:00", title: "하버브리지 보며 커피 (노스 시드니)", place: "milsons" },
+            { time: "15:15", title: "기차로 숙소 복귀", place: "stay" },
+            { time: "16:15", title: "숙소 도착 목표 · 샤워, 환복 및 휴식", place: "stay" },
+            { time: "18:15", title: "숙소에서 모스만 차우더베이로 우버 출발", place: "lheritage" },
+            { time: "19:30", title: "저녁: L'Héritage (부야베스)", place: "lheritage" }
+          ]
+        },
+        {
+          label: "B안",
+          name: "맨리 · 스노클",
+          items: [
+            { time: "09:00", title: "서큘러키 → 맨리 페리 (약 30분)", place: "manlyferry", gather: "서큘러키 3번 부두" },
+            { time: "10:00", title: "셸리비치 스노클 (장비 대여)", place: "shelly" },
+            { time: "12:30", title: "점심: 맨리 코르소", place: "manly" },
+            { time: "13:30", title: "노스헤드 전망대 또는 맨리 워크 일부 · 15:15까지 맨리 부두 복귀", place: "" },
+            { time: "15:30", title: "맨리 → 서큘러키 페리 탑승 목표 · 당일 시간표 확인", place: "manlyferry" },
+            { time: "16:30", title: "그린스퀘어 숙소 도착 목표 · 샤워, 환복 및 휴식", place: "stay" },
+            { time: "18:15", title: "숙소에서 모스만 차우더베이로 우버 출발", place: "lheritage" },
+            { time: "19:30", title: "저녁: L'Héritage (부야베스)", place: "lheritage" }
+          ]
+        }
       ]
     },
     {
@@ -511,6 +532,22 @@ self.TRIP = {
       short: "드라이 렌당으로 유명",
       type: "인도네시아",
       desc: "같은 거리의 인도네시아 식당이에요. 파당식 드라이 렌당(소고기 커리 조림)으로 유명해요.",
+      image: ""
+    },
+    {
+      id: "taronga",
+      name: "타롱가 동물원",
+      en: "Taronga Zoo Sydney",
+      type: "동물원",
+      desc: "서큘러키에서 페리로 약 12분 걸리는 항구 언덕의 동물원이에요. 코알라를 볼 수 있고, 캥거루와 왈라비가 있는 구역을 직접 걸어요. 2월은 9시 30분~17시에 열어요. 입장권은 온라인이 현장보다 싸요(성인 A$51.30부터). 2월 10일 A안이에요.",
+      image: ""
+    },
+    {
+      id: "milsons",
+      name: "밀슨스 포인트",
+      en: "Milsons Point Sydney",
+      type: "산책 · 커피",
+      desc: "하버브리지 북쪽 끝 동네예요. 다리와 오페라하우스를 건너편에서 바라볼 수 있어요. 2월 10일 A안에서 커피 마시며 쉬는 곳이에요. 카페는 그날 문 연 곳으로 골라요.",
       image: ""
     },
     {

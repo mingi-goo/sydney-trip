@@ -116,8 +116,33 @@
 
   // ───────── 일정 펼치기 ─────────
   // 각 일정에 start(시작), until(이때까지 '지금'), dayIndex를 붙입니다.
+  // plans(A안·B안)가 있는 날은 '지금' 화면용으로 두 안을 시각순으로 합칩니다. 일정 화면은 renderPlans가 나눠 그립니다.
+  function mergePlans(day) {
+    var times = [];
+    day.plans.forEach(function (p) {
+      p.items.forEach(function (it) { if (times.indexOf(it.time) < 0) times.push(it.time); });
+    });
+    return times.sort().map(function (tm) {
+      var on = [], gathers = [], ids = [];
+      day.plans.forEach(function (p) {
+        var cur = p.items.filter(function (it) { return it.time <= tm; }).pop();
+        if (!cur) return;
+        on.push({ label: p.label, title: cur.title });
+        if (cur.gather && cur.time === tm) gathers.push(p.label + " " + cur.gather);
+        [].concat(cur.place || []).forEach(function (id) { if (ids.indexOf(id) < 0) ids.push(id); });
+      });
+      var same = on.every(function (x) { return x.title === on[0].title; });
+      return {
+        time: tm,
+        title: same ? on[0].title : on.map(function (x) { return x.label + " " + x.title; }).join("\n"),
+        place: ids,
+        gather: gathers.join(" / ")
+      };
+    });
+  }
   var flat = [];
   T.days.forEach(function (day, di) {
+    if (day.plans) day.items = mergePlans(day);
     day.items.forEach(function (it) {
       flat.push({
         item: it,
@@ -439,6 +464,25 @@
     $("#tab-bookings").innerHTML = html;
   }
 
+  // 하루를 세로로 반 나눠 A안·B안을 나란히 보여줍니다.
+  function renderPlans(day, t) {
+    return '<div class="plans">' + day.plans.map(function (p) {
+      return '<section class="plan"><h3 class="plan-head"><b>' + esc(p.label) + "</b>" + esc(p.name) + '</h3><ul class="plan-slots">' +
+        p.items.map(function (it, i) {
+          var ids = placeIds(it);
+          var next = p.items[i + 1];
+          var start = toMs(day.date, it.time);
+          var until = toMs(day.date, it.end || (next ? next.time : T.dayEnd || "23:00"));
+          var cls = "plan-slot" + (t >= until ? " past" : t >= start ? " current" : "");
+          var inner = '<span class="slot-time">' + esc(it.time) + "</span>" +
+            '<span class="plan-title">' + esc(it.title) + "</span>";
+          return "<li>" + (ids.length
+            ? '<button type="button" class="' + cls + '" data-goplace="' + esc(ids.join(",")) + '">' + inner + "</button>"
+            : '<div class="' + cls + '">' + inner + "</div>") + "</li>";
+        }).join("") + "</ul></section>";
+    }).join("") + "</div>";
+  }
+
   function renderSchedule() {
     var t = now();
     var s = status(t);
@@ -448,8 +492,9 @@
       html +=
         '<section class="day" id="day-' + di + '">' +
         '<div class="day-head"><h2>' + esc(day.label) + "</h2><span>" + dateLabel(day.date) + "</span></div>" +
-        (day.note ? '<p class="day-note">' + esc(day.note) + "</p>" : "") +
-        '<ul class="slots">';
+        (day.note ? '<p class="day-note">' + esc(day.note) + "</p>" : "");
+      if (day.plans) { html += renderPlans(day, t) + "</section>"; return; }
+      html += '<ul class="slots">';
       flat.forEach(function (e, i) {
         if (e.dayIndex !== di) return;
         var it = e.item;
