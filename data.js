@@ -198,8 +198,9 @@ self.TRIP = {
           name: "맨리 · 스노클",
           items: [
             { time: "09:00", title: "서큘러키 → 맨리 페리 (약 30분)", place: "manlyferry", gather: "서큘러키 3번 부두" },
-            { time: "10:00", title: "셸리비치 스노클 (장비 대여)", place: "shelly" },
-            { time: "12:30", title: "점심: 맨리 코르소", place: "manly" },
+            { time: "09:40", title: "스노클 장비 대여 · 짐은 사물함에", place: "surfhire" },
+            { time: "10:30", title: "셸리비치 스노클 · 끝나고 샤워", place: "shelly" },
+            { time: "12:30", title: "장비 반납 후 점심: 맨리 코르소", place: ["manly", "surfhire"] },
             { time: "13:30", title: "노스헤드 전망대 또는 맨리 워크 일부 · 15:15까지 맨리 부두 복귀", place: "" },
             { time: "15:30", title: "맨리 → 서큘러키 페리 탑승 목표 · 당일 시간표 확인", place: "manlyferry" },
             { time: "16:30", title: "그린스퀘어 숙소 도착 목표 · 샤워, 환복 및 휴식", place: "stay" },
@@ -551,11 +552,19 @@ self.TRIP = {
       image: ""
     },
     {
+      id: "surfhire",
+      name: "Manly Surf Hire",
+      en: "Manly Surf Hire 49 North Steyne Manly",
+      type: "장비 대여",
+      desc: "맨리 해변 앞 대여점이에요. 마스크와 스노클 A$10부터, 오리발 A$5 정도예요. 가격은 예약 사이트마다 달라서 빌릴 때 확인해요. 사물함도 빌려줘요. 수영을 할 줄 알아야 빌릴 수 있고, 장비는 당일 반납이에요.",
+      image: ""
+    },
+    {
       id: "shelly",
       name: "셸리비치",
       en: "Shelly Beach Manly",
       type: "스노클",
-      desc: "해양보호구역이라 물고기가 많고 파도가 잔잔해요. 맨리 해변 끝에서 걸어서 10~15분. 장비는 근처에서 빌려요.",
+      desc: "해양보호구역이라 물고기가 많고 파도가 잔잔해요. 맨리 해변 끝에서 걸어서 10~15분, 페리 부두에서는 약 20분이에요. 장비는 맨리 해변 앞에서 미리 빌려 가요. 해변에 샤워실과 탈의실이 있어요. 며칠 비가 온 뒤에는 물속이 잘 안 보일 수 있어요.",
       image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Shelly_Beach_in_Manly_Sydney_Australia.jpg/960px-Shelly_Beach_in_Manly_Sydney_Australia.jpg",
       credit: "사진: Hardlinerr, CC BY-SA 4.0 / 위키미디어 커먼즈"
     },
