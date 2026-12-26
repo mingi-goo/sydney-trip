@@ -176,38 +176,16 @@ self.TRIP = {
     {
       date: "2027-02-10",
       label: "4일차",
-      note: "A안과 B안 중에 고르는 날이에요. 저녁 예약은 같아요.",
-      // plans: 화면을 세로로 반 나눠 나란히 보여줍니다. 하나로 정해지면 고른 안의 items만 남기고 plans를 지웁니다.
-      plans: [
-        {
-          label: "A안",
-          name: "타롱가 동물원",
-          items: [
-            { time: "09:00", title: "서큘러키 → 타롱가 페리 (약 12분)", place: "taronga", gather: "서큘러키 선착장 · 부두는 당일 안내판 확인" },
-            { time: "09:30", title: "타롱가 동물원 · 점심까지", place: "taronga" },
-            { time: "13:30", title: "노스 시드니 수영장으로 우버 이동", place: "northpool" },
-            { time: "14:00", title: "수영장 카페 Grandstand Kiosk · 하버브리지 보며 커피", place: "northpool" },
-            { time: "15:15", title: "기차로 숙소 복귀", place: "stay" },
-            { time: "16:15", title: "숙소 도착 목표 · 샤워, 환복 및 휴식", place: "stay" },
-            { time: "18:15", title: "숙소에서 모스만 차우더베이로 우버 출발", place: "lheritage" },
-            { time: "19:30", title: "저녁: L'Héritage (부야베스)", place: "lheritage" }
-          ]
-        },
-        {
-          label: "B안",
-          name: "맨리 · 스노클",
-          items: [
-            { time: "09:00", title: "서큘러키 → 맨리 페리 (약 30분)", place: "manlyferry", gather: "서큘러키 3번 부두" },
-            { time: "09:40", title: "스노클 장비 대여 · 짐은 사물함에", place: "surfhire" },
-            { time: "10:30", title: "셸리비치 스노클 · 끝나고 샤워", place: "shelly" },
-            { time: "12:30", title: "장비 반납 후 점심: 맨리 코르소", place: ["manly", "surfhire"] },
-            { time: "13:30", title: "노스헤드 전망대 또는 맨리 워크 일부 · 15:15까지 맨리 부두 복귀", place: "" },
-            { time: "15:30", title: "맨리 → 서큘러키 페리 탑승 목표 · 당일 시간표 확인", place: "manlyferry" },
-            { time: "16:30", title: "그린스퀘어 숙소 도착 목표 · 샤워, 환복 및 휴식", place: "stay" },
-            { time: "18:15", title: "숙소에서 모스만 차우더베이로 우버 출발", place: "lheritage" },
-            { time: "19:30", title: "저녁: L'Héritage (부야베스)", place: "lheritage" }
-          ]
-        }
+      note: "타롱가 동물원 · 하버브리지 커피 · L'Héritage",
+      items: [
+        { time: "09:00", title: "서큘러키 → 타롱가 페리 (약 12분)", place: "taronga", gather: "서큘러키 선착장 · 부두는 당일 안내판 확인" },
+        { time: "09:30", title: "타롱가 동물원 · 점심까지", place: "taronga" },
+        { time: "13:30", title: "노스 시드니 수영장으로 우버 이동", place: "northpool" },
+        { time: "14:00", title: "수영장 카페 Grandstand Kiosk · 하버브리지 보며 커피", place: "northpool" },
+        { time: "15:15", title: "기차로 숙소 복귀", place: "stay" },
+        { time: "16:15", title: "숙소 도착 목표 · 샤워, 환복 및 휴식", place: "stay" },
+        { time: "18:15", title: "숙소에서 모스만 차우더베이로 우버 출발", place: "lheritage" },
+        { time: "19:30", title: "저녁: L'Héritage (부야베스)", place: "lheritage" }
       ]
     },
     {
@@ -227,16 +205,14 @@ self.TRIP = {
     {
       date: "2027-02-12",
       label: "6일차",
-      note: "피시마켓 · 하버브리지 커피 · 춘절 차이나타운",
+      note: "피시마켓 · 쇼핑 · 오페라 바 · 춘절 차이나타운",
       items: [
         {"time": "08:30", "title": "피시마켓 · 흰살 회 또는 익힌 새우와 피시앤칩스", "place": "fishmarket"},
         {"time": "10:30", "title": "이른 점심 · Tam Jiak", "place": "tamjiak"},
         {"time": "11:30", "title": "피어몬트에서 바랑가루까지 물가 산책", "place": "barangaroo"},
         {"time": "13:00", "title": "NSW 주립미술관 또는 패딩턴 쇼핑", "place": ["artgallery", "paddington"]},
-        { time: "14:45", title: "숙소에서 짐 1차 정리", place: "stay" },
-        { time: "15:20", title: "그린스퀘어역 → 센트럴역 환승 → 밀슨스 포인트역", place: "" },
-        { time: "16:00", end: "17:00", title: "노스 시드니 수영장 카페 · 하버브리지 보며 커피 (2/10 A안이면 생략)", place: "northpool" },
-        { time: "17:20", title: "밀슨스 포인트 선착장 → 서큘러키 페리 · 오페라 바까지 도보", place: "circularquay" },
+        { time: "15:00", title: "숙소에서 짐 1차 정리 · 휴식", place: "stay" },
+        { time: "17:20", title: "그린스퀘어역 → 서큘러키역 기차 · 오페라 바까지 도보", place: "circularquay" },
         { time: "18:00", title: "하버 전망 아페리티보 · 로제 한 잔", place: "operabar" },
         { time: "19:15", end: "20:00", title: "춘절 차이나타운 산책 · 금요 야시장", place: "chinatownmarket" },
         { time: "20:00", title: "저녁 · Ho Jiak Haymarket (페낭식 말레이시아 음식)", place: "hojiak" },
@@ -540,42 +516,8 @@ self.TRIP = {
       name: "타롱가 동물원",
       en: "Taronga Zoo Sydney",
       type: "동물원",
-      desc: "서큘러키에서 페리로 약 12분 걸리는 항구 언덕의 동물원이에요. 코알라를 볼 수 있고, 캥거루와 왈라비가 있는 구역을 직접 걸어요. 2월은 9시 30분~17시에 열어요. 입장권은 온라인이 현장보다 싸요(성인 A$51.30부터). 2월 10일 A안이에요.",
+      desc: "서큘러키에서 페리로 약 12분 걸리는 항구 언덕의 동물원이에요. 코알라를 볼 수 있고, 캥거루와 왈라비가 있는 구역을 직접 걸어요. 2월은 9시 30분~17시에 열어요. 입장권은 온라인이 현장보다 싸요(성인 온라인 A$51.30부터, 현장 A$57). 3장 미리 예매해요.",
       image: ""
-    },
-    {
-      id: "manlyferry",
-      name: "맨리 페리",
-      en: "Manly Ferry Circular Quay Wharf 3",
-      type: "이동",
-      desc: "서큘러키에서 맨리까지 약 30분이에요. 오페라하우스와 하버브리지를 물 위에서 보는 가장 싼 방법이에요. 교통카드 대신 신용카드를 단말기에 탭하면 돼요.",
-      image: ""
-    },
-    {
-      id: "surfhire",
-      name: "Manly Surf Hire",
-      en: "Manly Surf Hire 49 North Steyne Manly",
-      type: "장비 대여",
-      desc: "맨리 해변 앞 대여점이에요. 마스크와 스노클 A$10부터, 오리발 A$5 정도예요. 가격은 예약 사이트마다 달라서 빌릴 때 확인해요. 사물함도 빌려줘요. 수영을 할 줄 알아야 빌릴 수 있고, 장비는 당일 반납이에요.",
-      image: ""
-    },
-    {
-      id: "shelly",
-      name: "셸리비치",
-      en: "Shelly Beach Manly",
-      type: "스노클",
-      desc: "해양보호구역이라 물고기가 많고 파도가 잔잔해요. 맨리 해변 끝에서 걸어서 10~15분, 페리 부두에서는 약 20분이에요. 장비는 맨리 해변 앞에서 미리 빌려 가요. 해변에 샤워실과 탈의실이 있어요. 며칠 비가 온 뒤에는 물속이 잘 안 보일 수 있어요.",
-      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Shelly_Beach_in_Manly_Sydney_Australia.jpg/960px-Shelly_Beach_in_Manly_Sydney_Australia.jpg",
-      credit: "사진: Hardlinerr, CC BY-SA 4.0 / 위키미디어 커먼즈"
-    },
-    {
-      id: "manly",
-      name: "맨리 코르소",
-      en: "The Corso Manly",
-      type: "거리",
-      desc: "페리 부두에서 맨리 해변까지 이어지는 보행자 거리예요. 점심은 여기서.",
-      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/The_Corso_Manly_2011.jpg/960px-The_Corso_Manly_2011.jpg",
-      credit: "사진: Terrazzo, CC BY 2.0 / 위키미디어 커먼즈"
     },
     {
       id: "lheritage",
